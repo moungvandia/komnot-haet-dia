@@ -1,4 +1,4 @@
-# Komnot Haet Dia 1.301 — private submission candidate
+# Komnot Haet Dia 1.301 — public submission candidate
 
 កំណត់ហេតុឌីយ៉ា is a Khmer and Latin display/text typeface inspired by Khmer typewriter-era book typography from the 1980s (អង្គុលីលេខ) in Regular 400 and Bold 700. This folder is a candidate for review, not an accepted Google Fonts release. The design is derived and reinterpreted from OFL-licensed Noto Serif Khmer technical/outline foundations, rather than an exclusively original typeface. See provenance notes.
 
@@ -22,7 +22,7 @@ Use Python 3.12 and fonttools 4.69.1:
 ## QA
 Read documentation/QA-AND-RELEASE-GATES.md and tests. The offline FontBakery Google Fonts profile test is a separate test from earlier Fontspector reports and is not evidence of Google acceptance. The exact V1.301 binaries returned 0 failures, 26 warnings and 194 passes in FontBakery’s Google Fonts profile (offline). Both Regular and Bold were tested on macOS by Vandy Moung, who reported successful installation and typing in Khmer and English. Independent proofing remains necessary.
 
-The source repository remains private pending approval for a public release. Windows, Word, Canva and independent Khmer type-design review remain to be checked. The original online reference images and unrelated font files are not distributed.
+The source repository is public as of 31 December 2026. Windows, Word, Canva and independent Khmer type-design review remain to be checked. The original online reference images and unrelated font files are not distributed.
 
 License: SIL OFL 1.1 with original notices preserved; see OFL.txt and documentation/PROVENANCE-V1.2.md.
 
