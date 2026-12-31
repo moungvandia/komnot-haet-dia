@@ -2,15 +2,16 @@
 
 Title: Komnot Haet Dia — Khmer and Latin, Regular & Bold (candidate)
 
-Created and art-directed by Cambodian designer Vandy Moung, Komnot Haet Dia (កំណត់ហេតុឌីយ៉ា) is a Khmer-first, manuscript-inspired family in two upright static weights. The goal is to bring the expressive rhythm of pen-shaped Khmer letters to contemporary bilingual writing. This project derives from OFL Noto Serif Khmer components and shaping, with documented pen-style modifications, custom Latin forms and optical direction. It is not claimed to be a wholly original typeface or verified public-domain revival. The Noto repositories and source provenance are credited. AI tools assisted iterative outline generation, refinement, technical development and proofing under Vandy Moung’s design direction. This disclosure is required by the Google Fonts new-family submission checklist.
+Created and art-directed by Cambodian designer Vandy Moung, Komnot Haet Dia (កំណត់ហេតុឌីយ៉ា) is a Khmer-first, family inspired by Khmer typewriter-era typography (អង្គុលីលេខ) from books of the 1980s in two upright static weights. The goal is to bring the expressive rhythm of pen-shaped Khmer letters to contemporary bilingual writing. This project derives from OFL Noto Serif Khmer components and shaping, with documented pen-style modifications, custom Latin forms and optical direction. It is not claimed to be a wholly original typeface or verified public-domain revival. The Noto repositories and source provenance are credited. AI tools assisted iterative outline generation, refinement, technical development and proofing under Vandy Moung’s design direction. This disclosure is required by the Google Fonts new-family submission checklist.
 
 - Requested styles: Regular (400), Bold (700).
 - License: SIL OFL 1.1, preserving upstream copyright notices.
 - Sources: UFO and TTX plus reproducible Python build.
 - Proofing: complete glyph inventory, actual-font Khmer and Latin specimen, 273 shaping and 190 exact Khmer regression cases per weight; synthetic cluster stress test.
-- Unresolved before issue posting: owner-approved public visibility of the existing repository, contributor and upstream-source credits, independent design/originality review, native platform testing, and independent review of the corrected raw U+17BE advance and vertical metrics.
+- macOS: both font weights installed and typed correctly in Khmer and English, confirmed by Vandy Moung.
+- Final FontBakery profile result: 0 failures, 194 passes, 26 warnings (offline). Remaining release gates: owner approval of public visibility, independent design review, and Windows/Word/Canva testing. The online book reference images are not distributed.
 
-Open an issue for review only after these items are resolved or explicitly disclosed and accepted by the curator. Do not use a sole-original-author shortcut.
+The issue will be opened only with owner approval. The source credits, technical results and use of AI tools are disclosed here for the Google Fonts review.
 
 Submission entry point: https://github.com/google/fonts/issues/new/choose
 

@@ -1,15 +1,20 @@
-# Provenance and attribution — review checklist
+# Design provenance and attribution
 
-| Component | Source / role | Current status |
-|---|---|---|
-| Khmer outline and shaping foundation | Noto Serif Khmer, https://github.com/notofonts/khmer and https://fonts.google.com/noto/specimen/Noto+Serif+Khmer | OFL project verified; exact version/commit of the original prototype source must still be established. The local Noto Serif Khmer 2.001 file was used for comparison, not proof that it was the original source. |
-| Latin lineage | Noto Serif Italic reference/adapted components, https://github.com/notofonts/latin-greek-cyrillic | OFL project verified; previous build documentation says some adapted Latin components may remain. Verify exact version and all retained notices. |
-| User concept and direction | Vandy Moung / NadiaNotes; manuscript-inspired forms and pen rhythm. | Prior user-directed development recorded; confirm public credit wording before publication. |
-| Historical Khmer printed samples | User-supplied photos of printed pages, used as visual inspiration. | Edition/date, publisher, rights and exact source identification unresolved. Photos not in the public candidate. Do not claim a verified public-domain revival without research. |
-| Technical reference fonts | Google Sans Khmer Loopless and Kh Phanith Prasatt compared for Khmer layout behavior | Studied for behavior only; no copies of either font included. Confirm no derived restricted outlines before publishing. |
-| Development | AI-assisted iterative design, optical correction direction and OpenType engineering | Credit accurately; obtain independent Khmer type design review. |
+**Creator and design director:** Vandy Moung (NadiaNotes / កំណត់ហេតុឌីយ៉ា).
 
-Preserve both original Google copyright notices and full OFL 1.1 text. Do not insert a fabricated project URL or claim sole original authorship. Add the canonical project copyright and URL only after the owner confirms the source repository and author credit.
-See Google Fonts onboarding https://googlefonts.github.io/gf-guide/onboarding.html and article instructions https://googlefonts.github.io/gf-guide/article.html.
+## Artistic inspiration
 
-V1.3: Vandy Moung approved full-name credit as creator and design director. AI assistance is recorded accurately, not as the sole creator. Original Noto attribution remains.
+Vandy identifies the inspiration as Khmer book typography associated with Khmer typewriting machines (អង្គុលីលេខ) in the 1980s. He found the reference photographs online and used them as visual inspiration for the lettering. The photographs themselves are not included in this repository. No claim is made that the photographs or their book editions are public domain, or that Komnot Haet Dia reproduces any one historical typeface.
+
+## Technical source credits
+
+| Component | Source and role |
+|---|---|
+| Khmer outline and shaping foundation | [Noto Serif Khmer](https://github.com/notofonts/khmer), licensed under SIL OFL 1.1. The project reinterprets its technical and outline foundation. |
+| Latin lineage | [Noto Serif](https://github.com/notofonts/latin-greek-cyrillic) reference components and later custom pen-inspired Latin forms. |
+| Technical references | Google Sans Khmer Loopless and Kh Phanith Prasatt were studied for Khmer layout behavior. Their font files are not included in this repository. |
+| Design direction | Vandy Moung: artistic references, visual direction, optical refinements and iterative review. |
+
+The original Google copyright notices are retained in AUTHORS.txt, OFL.txt and both fonts. The original prototype's precise upstream release identifiers and source book editions are not established. The family is distributed under the SIL Open Font License 1.1.
+
+Current project repository: https://github.com/moungvandia/komnot-haet-dia

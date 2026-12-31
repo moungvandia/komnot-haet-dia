@@ -1,4 +1,4 @@
-# Quality and release gates — Version 1.300
+# Quality and release gates — Version 1.301
 
 ## What was done
 1. 525 Regular and 588 Bold glyphs had redundant/overlapping paths simplified with a 200-pixel raster comparison guard; maximum relative raster difference in the cleanup pass was under 0.6%. Some residual tiny path-segment warnings remain; this is not a claim of perfect outlines.
@@ -9,17 +9,16 @@
 ## Verified tests
 - FontBakery 1.1.0 Google Fonts profile, offline (--skip-network), both weights. This is a separate validator from the earlier V1.0 Fontspector results.
 - All 273 existing shaping tests, 190 exact Khmer position regressions, 319 Latin Core mappings and 14 latent dotted-circle mark attachments, per weight.
-- All 18,513 synthetic base/subscript/vowel clusters per weight produce exactly the same glyph names and positions as V1.1. Used mechanical combinations to stress test, not as a dictionary. All old ordinary samples fit the new default vertical bounds: Regular -652 to 1268, Bold -662 to 1276. 78 Regular and 92 Bold synthetic combinations extend below the new default box, but every tested cluster fits the Windows clipping envelope. Extremely deep synthetic combinations may need extra paragraph leading. Native Word, Font Book and Canva testing remain pending.
+- All 18,513 synthetic base/subscript/vowel clusters per weight produce exactly the same glyph names and positions as V1.1. Used mechanical combinations to stress test, not as a dictionary. All old ordinary samples fit the new default vertical bounds: Regular -652 to 1268, Bold -662 to 1276. 78 Regular and 92 Bold synthetic combinations extend below the new default box, but every tested cluster fits the Windows clipping envelope. Extremely deep synthetic combinations may need extra paragraph leading. macOS installation and typing in both weights were tested by Vandy Moung, who reported all good on 31 December 2026. Native Windows, Microsoft Word and Canva testing remain pending.
 - All 677 glyphs per weight and 487 Unicode mappings retained. GSUB/GPOS/GDEF semantic XML unchanged from V1.1 and rebuilt source. Only intentional path cleanup and two RO optical changes affected outlines.
-- Public-facing designer bio and font description credit Vandy Moung; the private provenance and formal submission draft keep the required accurate tool-use disclosure. Google's new-family checklist requires disclosure of AI use; see https://github.com/google/fonts/issues/11053.
 
 ## Remaining before submission
-- The real private GitHub URL and canonical copyright record are set; original notices are retained. Verify source and contributor attribution before public release.
-- Recheck quality warnings and native-platform font rendering; an independent Khmer type designer should proof the final optical changes and letter distinctions (ក/ត, ប/ច, etc.), accent forms and phrase-level readability. No claim of catalog acceptance.
-- Review Noto-origin details, reference rights and OFL before publication. The historical photos and unrelated technical-reference fonts are not included.
+- The real private GitHub URL and canonical copyright record are set; original notices are retained. Creator and design director credit is confirmed as Vandy Moung.
+- Review the remaining quality warnings and other native platforms; an independent Khmer type designer should proof the final optical changes and letter distinctions (ក/ត, ប/ច, etc.), accent forms and phrase-level readability. No claim of catalog acceptance.
+- Noto attribution and the OFL notices are retained. Online photographic references were used for inspiration and are not distributed.
 
 ## Final validator comparison for the exact V1.3 binaries
 V1.1: 14 FAIL / 29 WARN / 177 PASS, with 222 skipped and 13 informational.
-V1.3: 2 FAIL / 26 WARN / 192 PASS, with 220 skipped and 15 informational. No fatal checks or tool errors. Both remaining FAIL results are googlefonts/font_copyright (one per weight). The line height and base width checks pass. Full detailed report and historical comparison are in tests. This offline run is not a guarantee of catalog acceptance.
+V1.3: 2 FAIL / 26 WARN / 192 PASS, with 220 skipped and 15 informational. No fatal checks or tool errors. The two FAIL results at V1.3 were googlefonts/font_copyright (one per weight), subsequently resolved in V1.301. The line height and base width checks pass. Full detailed report and historical comparison are in tests. This offline run is not a guarantee of catalog acceptance.
 
 V1.301: 0 FAIL / 26 WARN / 194 PASS, with 220 skipped and 15 informational. No fatal checks or tool errors. Canonical copyright check now passes with the verified owner repository URL; glyphs and shaping are unchanged from V1.3.
