@@ -13,7 +13,7 @@
 - All 677 glyphs per weight and 487 Unicode mappings retained. GSUB/GPOS/GDEF semantic XML unchanged from V1.1 and rebuilt source. Only intentional path cleanup and two RO optical changes affected outlines.
 
 ## Remaining before submission
-- The real private GitHub URL and canonical copyright record are set; original notices are retained. Creator and design director credit is confirmed as Vandy Moung.
+- The public GitHub URL and canonical copyright record are set; original notices are retained. Creator and design director credit is confirmed as Vandy Moung.
 - Review the remaining quality warnings and other native platforms; an independent Khmer type designer should proof the final optical changes and letter distinctions (ក/ត, ប/ច, etc.), accent forms and phrase-level readability. No claim of catalog acceptance.
 - Noto attribution and the OFL notices are retained. Online photographic references were used for inspiration and are not distributed.
 
