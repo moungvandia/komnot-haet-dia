@@ -1,0 +1,26 @@
+{
+  "Regular": {
+    "glyphs": 677,
+    "unicode_mappings": 487,
+    "cases": 18786,
+    "position_changes_intentional": 81,
+    "extents": [
+      -970.0,
+      1279
+    ],
+    "sha256": "e0b661587b25432b10bf4a3c4abbaf7e155e996c67d3c5c1ca2c287bc84d6bcc",
+    "byte_identical_rebuild": true
+  },
+  "Bold": {
+    "glyphs": 677,
+    "unicode_mappings": 487,
+    "cases": 18786,
+    "position_changes_intentional": 81,
+    "extents": [
+      -980,
+      1297
+    ],
+    "sha256": "24bb50a59c9cdcae4ee1d88a1469e2433cb830aed616dd480ffcbc0b1a8b361e",
+    "byte_identical_rebuild": true
+  }
+}
