@@ -1,0 +1,7 @@
+# Design provenance
+
+- Design direction: Bank / NadiaNotes requested historical Khmer manuscript character based on supplied photographs of printed Khmer pages. Their exact title, publisher, author, dates, and public-domain status have not been independently verified. Source photographs are excluded from the proposed public repository; verify rights before distributing them.
+- Technical lineage: prior prototypes used OFL-licensed Noto Serif Khmer as the base glyph and complex-script shaping implementation. Early Latin components used Noto Serif Italic. Later prototypes revised the outlines with pen paths, optical corrections and user feedback, including ក/ត, ប/ច and the open top of ប.
+- V1.0 adds pen-derived Latin Core accented letters, marks, variants, punctuation and symbols; simplifies redundant outline points. Previously reviewed Khmer outlines and advances were retained after per-glyph topology/weight checks rather than forcing potentially harmful changes. Khmer glyphs are not represented as entirely newly drawn artwork.
+- The inherited 2015 Google LLC and 2016 Google Inc. notices and OFL 1.1 are retained. Verify exact upstream releases, source URLs, relevant copyright holders and any reserved-name terms before submission. Maintain a source provenance record; do not claim sole original authorship.
+- AI-assisted construction was used. Human Khmer proofing and independent type design review remain appropriate.

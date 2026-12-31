@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="latn.uni005B" format="2">
+  <advance width="312"/>
+  <unicode hex="005B"/>
+  <outline>
+    <contour>
+      <point x="345" y="638" type="line"/>
+      <point x="283" y="626" type="line"/>
+      <point x="282" y="626" type="line"/>
+      <point x="256" y="484" type="line"/>
+      <point x="206" y="240" type="line"/>
+      <point x="165" y="8" type="line"/>
+      <point x="171" y="8" type="line"/>
+      <point x="229" y="-8" type="line"/>
+      <point x="222" y="-44" type="line"/>
+      <point x="159" y="-60" type="line"/>
+      <point x="119" y="-60" type="line"/>
+      <point x="76" y="-49" type="line"/>
+      <point x="55" y="-4" type="line"/>
+      <point x="97" y="218" type="line"/>
+      <point x="142" y="507" type="line"/>
+      <point x="166" y="640" type="line"/>
+      <point x="191" y="703" type="line"/>
+      <point x="256" y="698" type="line"/>
+      <point x="296" y="698" type="line"/>
+      <point x="353" y="686" type="line"/>
+    </contour>
+    <contour>
+      <point x="272" y="626" type="line"/>
+      <point x="243" y="626" type="line"/>
+      <point x="267" y="621" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.komnothaetdia.originalLSB</key>
+      <integer>55</integer>
+    </dict>
+  </lib>
+</glyph>

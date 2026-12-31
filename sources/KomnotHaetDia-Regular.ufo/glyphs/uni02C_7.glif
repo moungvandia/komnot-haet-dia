@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni02C7" format="2">
+  <advance width="282"/>
+  <unicode hex="02C7"/>
+  <outline>
+    <contour>
+      <point x="80" y="701" type="line"/>
+      <point x="126" y="669" type="line"/>
+      <point x="141" y="679" type="line"/>
+      <point x="164" y="686" type="line"/>
+      <point x="207" y="704" type="line"/>
+      <point x="238" y="670" type="line"/>
+      <point x="227" y="650" type="line"/>
+      <point x="208" y="607" type="line"/>
+      <point x="180" y="572" type="line"/>
+      <point x="119" y="560" type="line"/>
+      <point x="81" y="587" type="line"/>
+      <point x="62" y="618" type="line"/>
+      <point x="44" y="673" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.komnothaetdia.originalLSB</key>
+      <integer>44</integer>
+    </dict>
+  </lib>
+</glyph>

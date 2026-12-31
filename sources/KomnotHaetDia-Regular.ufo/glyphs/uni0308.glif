@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni0308" format="2">
+  <unicode hex="0308"/>
+  <outline>
+    <contour>
+      <point x="-19" y="31" type="line"/>
+      <point x="-28" y="21" type="line"/>
+      <point x="-51" y="6" type="line"/>
+      <point x="-75" y="0" type="line"/>
+      <point x="-94" y="6" type="line"/>
+      <point x="-100" y="13" type="line"/>
+      <point x="-103" y="21" type="line"/>
+      <point x="-103" y="31" type="line"/>
+      <point x="-99" y="42" type="line"/>
+      <point x="-93" y="53" type="line"/>
+      <point x="-84" y="63" type="line"/>
+      <point x="-61" y="78" type="line"/>
+      <point x="-37" y="84" type="line"/>
+      <point x="-18" y="78" type="line"/>
+      <point x="-12" y="71" type="line"/>
+      <point x="-9" y="63" type="line"/>
+      <point x="-13" y="42" type="line"/>
+    </contour>
+    <contour>
+      <point x="93" y="31" type="line"/>
+      <point x="84" y="21" type="line"/>
+      <point x="61" y="6" type="line"/>
+      <point x="37" y="0" type="line"/>
+      <point x="18" y="6" type="line"/>
+      <point x="12" y="13" type="line"/>
+      <point x="9" y="21" type="line"/>
+      <point x="9" y="31" type="line"/>
+      <point x="13" y="42" type="line"/>
+      <point x="19" y="53" type="line"/>
+      <point x="28" y="63" type="line"/>
+      <point x="51" y="78" type="line"/>
+      <point x="75" y="84" type="line"/>
+      <point x="94" y="78" type="line"/>
+      <point x="100" y="71" type="line"/>
+      <point x="103" y="63" type="line"/>
+      <point x="99" y="42" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.komnothaetdia.originalLSB</key>
+      <integer>-103</integer>
+    </dict>
+  </lib>
+</glyph>

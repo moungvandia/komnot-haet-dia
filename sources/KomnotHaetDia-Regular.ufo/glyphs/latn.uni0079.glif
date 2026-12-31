@@ -1,0 +1,56 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="latn.uni0079" format="2">
+  <advance width="480"/>
+  <unicode hex="0079"/>
+  <outline>
+    <contour>
+      <point x="203" y="475" type="line"/>
+      <point x="216" y="416" type="line"/>
+      <point x="219" y="336" type="line"/>
+      <point x="229" y="255" type="line"/>
+      <point x="242" y="189" type="line"/>
+      <point x="297" y="272" type="line"/>
+      <point x="382" y="415" type="line"/>
+      <point x="409" y="443" type="line"/>
+      <point x="431" y="478" type="line"/>
+      <point x="441" y="476" type="line"/>
+      <point x="442" y="477" type="line"/>
+      <point x="467" y="470" type="line"/>
+      <point x="502" y="462" type="line"/>
+      <point x="483" y="376" type="line"/>
+      <point x="429" y="247" type="line"/>
+      <point x="387" y="152" type="line"/>
+      <point x="335" y="44" type="line"/>
+      <point x="269" y="-71" type="line"/>
+      <point x="209" y="-151" type="line"/>
+      <point x="164" y="-198" type="line"/>
+      <point x="132" y="-217" type="line"/>
+      <point x="96" y="-224" type="line"/>
+      <point x="67" y="-211" type="line"/>
+      <point x="47" y="-196" type="line"/>
+      <point x="31" y="-180" type="line"/>
+      <point x="48" y="-160" type="line"/>
+      <point x="65" y="-169" type="line"/>
+      <point x="80" y="-165" type="line"/>
+      <point x="87" y="-149" type="line"/>
+      <point x="88" y="-138" type="line"/>
+      <point x="94" y="-126" type="line"/>
+      <point x="95" y="-119" type="line"/>
+      <point x="191" y="34" type="line"/>
+      <point x="193" y="38" type="line"/>
+      <point x="170" y="55" type="line"/>
+      <point x="160" y="98" type="line"/>
+      <point x="141" y="206" type="line"/>
+      <point x="136" y="249" type="line"/>
+      <point x="128" y="335" type="line"/>
+      <point x="125" y="399" type="line"/>
+      <point x="138" y="465" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.komnothaetdia.originalLSB</key>
+      <integer>31</integer>
+    </dict>
+  </lib>
+</glyph>

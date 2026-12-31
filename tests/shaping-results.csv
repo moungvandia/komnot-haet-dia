@@ -1,0 +1,274 @@
+﻿Category,Text,Language,Result,Glyphs
+base consonant,ក,,Pass,uni1780
+base consonant,ខ,,Pass,uni1781
+base consonant,គ,,Pass,uni1782
+base consonant,ឃ,,Pass,uni1783
+base consonant,ង,,Pass,uni1784
+base consonant,ច,,Pass,uni1785
+base consonant,ឆ,,Pass,uni1786
+base consonant,ជ,,Pass,uni1787
+base consonant,ឈ,,Pass,uni1788
+base consonant,ញ,,Pass,uni1789
+base consonant,ដ,,Pass,uni178A
+base consonant,ឋ,,Pass,uni178B
+base consonant,ឌ,,Pass,uni178C
+base consonant,ឍ,,Pass,uni178D
+base consonant,ណ,,Pass,uni178E
+base consonant,ត,,Pass,uni178F
+base consonant,ថ,,Pass,uni1790
+base consonant,ទ,,Pass,uni1791
+base consonant,ធ,,Pass,uni1792
+base consonant,ន,,Pass,uni1793
+base consonant,ប,,Pass,uni1794
+base consonant,ផ,,Pass,uni1795
+base consonant,ព,,Pass,uni1796
+base consonant,ភ,,Pass,uni1797
+base consonant,ម,,Pass,uni1798
+base consonant,យ,,Pass,uni1799
+base consonant,រ,,Pass,uni179A
+base consonant,ល,,Pass,uni179B
+base consonant,វ,,Pass,uni179C
+base consonant,ស,,Pass,uni179F
+base consonant,ហ,,Pass,uni17A0
+base consonant,ឡ,,Pass,uni17A1
+base consonant,អ,,Pass,uni17A2
+coeng,ក្ក,,Pass,uni1780 uni17D21780
+coeng,ក្ខ,,Pass,uni1780 uni17D21781
+coeng,ក្គ,,Pass,uni1780 uni17D21782
+coeng,ក្ឃ,,Pass,uni1780 uni17D21783
+coeng,ក្ង,,Pass,uni1780 uni17D21784
+coeng,ក្ច,,Pass,uni1780 uni17D21785
+coeng,ក្ឆ,,Pass,uni1780 uni17D21786
+coeng,ក្ជ,,Pass,uni1780 uni17D21787
+coeng,ក្ឈ,,Pass,uni1780 uni17D21788
+coeng,ក្ញ,,Pass,uni1780 uni17D21789
+coeng,ក្ដ,,Pass,uni1780 uni17D2178A
+coeng,ក្ឋ,,Pass,uni1780 uni17D2178B
+coeng,ក្ឌ,,Pass,uni1780 uni17D2178C
+coeng,ក្ឍ,,Pass,uni1780 uni17D2178D
+coeng,ក្ណ,,Pass,uni1780 uni17D2178E
+coeng,ក្ត,,Pass,uni1780 uni17D2178F
+coeng,ក្ថ,,Pass,uni1780 uni17D21790
+coeng,ក្ទ,,Pass,uni1780 uni17D21791
+coeng,ក្ធ,,Pass,uni1780 uni17D21792
+coeng,ក្ន,,Pass,uni1780 uni17D21793
+coeng,ក្ប,,Pass,uni1780 uni17D21794
+coeng,ក្ផ,,Pass,uni1780 uni17D21795
+coeng,ក្ព,,Pass,uni1780 uni17D21796
+coeng,ក្ភ,,Pass,uni1780 uni17D21797
+coeng,ក្ម,,Pass,uni1780 uni17D21798
+coeng,ក្យ,,Pass,uni1780 uni17D21799
+coeng,ក្រ,,Pass,uni17D2179A uni1780
+coeng,ក្ល,,Pass,uni1780 uni17D2179B
+coeng,ក្វ,,Pass,uni1780 uni17D2179C
+coeng,ក្ស,,Pass,uni1780 uni17D2179F
+coeng,ក្ហ,,Pass,uni1780 uni17D217A0
+coeng,ក្អ,,Pass,uni1780 uni17D217A2
+independent vowel,ឥ,,Pass,uni17A5
+independent vowel,ឦ,,Pass,uni17A6
+independent vowel,ឧ,,Pass,uni17A7
+independent vowel,ឨ,,Pass,uni17A8
+independent vowel,ឩ,,Pass,uni17A9
+independent vowel,ឪ,,Pass,uni17AA
+independent vowel,ឫ,,Pass,uni17AB
+independent vowel,ឬ,,Pass,uni17AC
+independent vowel,ឭ,,Pass,uni17AD
+independent vowel,ឮ,,Pass,uni17AE
+independent vowel,ឯ,,Pass,uni17AF
+independent vowel,ឰ,,Pass,uni17B0
+independent vowel,ឱ,,Pass,uni17B1
+independent vowel,ឲ,,Pass,uni17B2
+independent vowel,ឳ,,Pass,uni17B3
+dependent vowel,កា,,Pass,uni178017B6
+dependent vowel,កិ,,Pass,uni1780 uni17B7
+dependent vowel,កី,,Pass,uni1780 uni17B8
+dependent vowel,កឹ,,Pass,uni1780 uni17B9
+dependent vowel,កឺ,,Pass,uni1780 uni17BA
+dependent vowel,កុ,,Pass,uni1780 uni17BB
+dependent vowel,កូ,,Pass,uni1780 uni17BC
+dependent vowel,កួ,,Pass,uni1780 uni17BD
+dependent vowel,កើ,,Pass,uni17C1 uni1780 uni17B8
+dependent vowel,កឿ,,Pass,uni17C1 uni1780 uni17BF.right1
+dependent vowel,កៀ,,Pass,uni17C1 uni1780 uni17C0.right1
+dependent vowel,កេ,,Pass,uni17C1 uni1780
+dependent vowel,កែ,,Pass,uni17C2 uni1780
+dependent vowel,កៃ,,Pass,uni17C3 uni1780
+dependent vowel,កោ,,Pass,uni17C1 uni178017B6
+dependent vowel,កៅ,,Pass,uni17C1 uni178017C5
+composite / vowel context,កំ,,Pass,uni1780 uni17C6
+composite / vowel context,កាំ,,Pass,uni178017B6 uni17C6
+composite / vowel context,កុំ,,Pass,uni1780 uni17BB uni17C6
+composite / vowel context,កះ,,Pass,uni1780 uni17C7
+composite / vowel context,កុះ,,Pass,uni1780 uni17BB uni17C7
+composite / vowel context,កេះ,,Pass,uni17C1 uni1780 uni17C7
+composite / vowel context,កោះ,,Pass,uni17C1 uni178017B6 uni17C7
+composite / vowel context,កិះ,,Pass,uni1780 uni17B7 uni17C7
+composite / vowel context,កៈ,,Pass,uni1780 uni17C8
+mark / sign / punctuation,កំ,,Pass,uni1780 uni17C6
+mark / sign / punctuation,កះ,,Pass,uni1780 uni17C7
+mark / sign / punctuation,កៈ,,Pass,uni1780 uni17C8
+mark / sign / punctuation,ក៉,,Pass,uni1780 uni17C9
+mark / sign / punctuation,ក៊,,Pass,uni1780 uni17CA
+mark / sign / punctuation,ក់,,Pass,uni1780 uni17CB
+mark / sign / punctuation,ក៌,,Pass,uni1780 uni17CC
+mark / sign / punctuation,ក៍,,Pass,uni1780 uni17CD
+mark / sign / punctuation,ក៎,,Pass,uni1780 uni17CE
+mark / sign / punctuation,ក៏,,Pass,uni1780 uni17CF
+mark / sign / punctuation,ក័,,Pass,uni1780 uni17D0
+mark / sign / punctuation,ក៑,,Pass,uni1780 uni17D1
+mark / sign / punctuation,ក្ក,,Pass,uni1780 uni17D21780
+mark / sign / punctuation,ក៓,,Pass,uni1780 uni17D3
+mark / sign / punctuation,។,,Pass,uni17D4
+mark / sign / punctuation,៕,,Pass,uni17D5
+mark / sign / punctuation,៖,,Pass,uni17D6
+mark / sign / punctuation,ៗ,,Pass,uni17D7
+mark / sign / punctuation,៘,,Pass,uni17D8
+mark / sign / punctuation,៙,,Pass,uni17D9
+mark / sign / punctuation,៚,,Pass,uni17DA
+mark / sign / punctuation,៛,,Pass,uni17DB
+mark / sign / punctuation,ៜ,,Pass,uni17DC
+mark / sign / punctuation,ក៝,,Pass,uni1780 uni17DD
+Khmer digit,០,,Pass,uni17E0
+Khmer digit,១,,Pass,uni17E1
+Khmer digit,២,,Pass,uni17E2
+Khmer digit,៣,,Pass,uni17E3
+Khmer digit,៤,,Pass,uni17E4
+Khmer digit,៥,,Pass,uni17E5
+Khmer digit,៦,,Pass,uni17E6
+Khmer digit,៧,,Pass,uni17E7
+Khmer digit,៨,,Pass,uni17E8
+Khmer digit,៩,,Pass,uni17E9
+Attak numeral,៰,,Pass,uni17F0
+Attak numeral,៱,,Pass,uni17F1
+Attak numeral,៲,,Pass,uni17F2
+Attak numeral,៳,,Pass,uni17F3
+Attak numeral,៴,,Pass,uni17F4
+Attak numeral,៵,,Pass,uni17F5
+Attak numeral,៶,,Pass,uni17F6
+Attak numeral,៷,,Pass,uni17F7
+Attak numeral,៸,,Pass,uni17F8
+Attak numeral,៹,,Pass,uni17F9
+lunar symbol,᧠,,Pass,uni19E0
+lunar symbol,᧡,,Pass,uni19E1
+lunar symbol,᧢,,Pass,uni19E2
+lunar symbol,᧣,,Pass,uni19E3
+lunar symbol,᧤,,Pass,uni19E4
+lunar symbol,᧥,,Pass,uni19E5
+lunar symbol,᧦,,Pass,uni19E6
+lunar symbol,᧧,,Pass,uni19E7
+lunar symbol,᧨,,Pass,uni19E8
+lunar symbol,᧩,,Pass,uni19E9
+lunar symbol,᧪,,Pass,uni19EA
+lunar symbol,᧫,,Pass,uni19EB
+lunar symbol,᧬,,Pass,uni19EC
+lunar symbol,᧭,,Pass,uni19ED
+lunar symbol,᧮,,Pass,uni19EE
+lunar symbol,᧯,,Pass,uni19EF
+lunar symbol,᧰,,Pass,uni19F0
+lunar symbol,᧱,,Pass,uni19F1
+lunar symbol,᧲,,Pass,uni19F2
+lunar symbol,᧳,,Pass,uni19F3
+lunar symbol,᧴,,Pass,uni19F4
+lunar symbol,᧵,,Pass,uni19F5
+lunar symbol,᧶,,Pass,uni19F6
+lunar symbol,᧷,,Pass,uni19F7
+lunar symbol,᧸,,Pass,uni19F8
+lunar symbol,᧹,,Pass,uni19F9
+lunar symbol,᧺,,Pass,uni19FA
+lunar symbol,᧻,,Pass,uni19FB
+lunar symbol,᧼,,Pass,uni19FC
+lunar symbol,᧽,,Pass,uni19FD
+lunar symbol,᧾,,Pass,uni19FE
+lunar symbol,᧿,,Pass,uni19FF
+historical / compatibility,ឝ,,Pass,uni179D
+historical / compatibility,ឞ,,Pass,uni179E
+historical / compatibility,ឣ,,Pass,uni17A3
+historical / compatibility,ឤ,,Pass,uni17A4
+historical / compatibility,឴,,Pass,space
+historical / compatibility,឵,,Pass,space
+rare coeng,ក្ឧ,,Pass,uni1780 uni17D217A7
+rare coeng,ក្ឫ,,Pass,uni1780 uni17D217AB
+rare coeng,ក្ឬ,,Pass,uni1780 uni17D217AC
+rare coeng,ក្ឯ,,Pass,uni1780 uni17D217AF
+rare coeng,ក្ឡ,,Pass,uni1780 uni17D217A1
+rare coeng,ក្ឝ,,Pass,uni1780 uni17D2179D
+rare coeng,ក្ឞ,,Pass,uni1780 uni17D2179E
+common Latin / punctuation,0,,Pass,latn.uni0030
+common Latin / punctuation,1,,Pass,latn.uni0031
+common Latin / punctuation,2,,Pass,latn.uni0032
+common Latin / punctuation,3,,Pass,latn.uni0033
+common Latin / punctuation,4,,Pass,latn.uni0034
+common Latin / punctuation,5,,Pass,latn.uni0035
+common Latin / punctuation,6,,Pass,latn.uni0036
+common Latin / punctuation,7,,Pass,latn.uni0037
+common Latin / punctuation,8,,Pass,latn.uni0038
+common Latin / punctuation,9,,Pass,latn.uni0039
+common Latin / punctuation,.,,Pass,period
+common Latin / punctuation,",",,Pass,comma
+common Latin / punctuation,:,,Pass,colon
+common Latin / punctuation,;,,Pass,semicolon
+common Latin / punctuation,!,,Pass,exclam
+common Latin / punctuation,?,,Pass,question
+common Latin / punctuation,(,,Pass,parenleft
+common Latin / punctuation,),,Pass,parenright
+common Latin / punctuation,[,,Pass,latn.uni005B
+common Latin / punctuation,],,Pass,latn.uni005D
+common Latin / punctuation,{,,Pass,latn.uni007B
+common Latin / punctuation,},,Pass,latn.uni007D
+common Latin / punctuation,«,,Pass,guillemotleft
+common Latin / punctuation,»,,Pass,guillemotright
+common Latin / punctuation,“,,Pass,quotedblleft
+common Latin / punctuation,”,,Pass,quotedblright
+common Latin / punctuation,‘,,Pass,quoteleft
+common Latin / punctuation,’,,Pass,quoteright
+common Latin / punctuation,+,,Pass,latn.uni002B
+common Latin / punctuation,-,,Pass,hyphen
+common Latin / punctuation,/,,Pass,slash
+common Latin / punctuation,%,,Pass,latn.uni0025
+common Latin / punctuation,$,,Pass,latn.uni0024
+common Latin / punctuation,&,,Pass,latn.uni0026
+common Latin / punctuation,@,,Pass,latn.uni0040
+common Latin / punctuation,#,,Pass,latn.uni0023
+support, ,,Pass,space
+support,​,,Pass,space
+support,‌,,Pass,space
+support,‍,,Pass,space
+support, ,,Pass,nbspace
+support,◌,,Pass,uni25CC
+word / shaping test,កា,,Pass,uni178017B6
+word / shaping test,តា,,Pass,uni178F17B6
+word / shaping test,ក្រ,,Pass,uni17D2179A uni1780
+word / shaping test,ត្រ,,Pass,uni17D2179A uni178F
+word / shaping test,បា,,Pass,uni179417B6
+word / shaping test,បៅ,,Pass,uni17C1 uni179417C5
+word / shaping test,ប៉ា,,Pass,uni179417B6 uni17C9
+word / shaping test,ស៊ូ,,Pass,uni179F uni17CA uni17BC
+word / shaping test,ខ្ញុំ,,Pass,uni1781 uni17D21789 uni17BB uni17C6
+word / shaping test,ខ្មែរ,,Pass,uni17C2 uni1781 uni17D21798 uni179A
+word / shaping test,ព្កុល,,Pass,uni1796 uni17D21780 uni17BB uni179B
+word / shaping test,ព្រះ,,Pass,uni17D2179A uni1796 uni17C7
+word / shaping test,ស្ត្រី,,Pass,uni17D2179A uni179F uni17D2178F uni17B8
+word / shaping test,សង្គ្រាម,,Pass,uni179F uni17D2179A.low uni178417B6 uni17D21782 uni1798
+word / shaping test,អត្ថន័យ,,Pass,uni17A2 uni178F uni17D21790 uni1793 uni17D0 uni1799
+word / shaping test,ឱ្យ,,Pass,uni17B1 uni17D21799
+word / shaping test,ឲ្យ,,Pass,uni17B2 uni17D21799
+word / shaping test,ថ្ងៃទី,,Pass,uni17C3 uni1790 uni17D21784 uni1791 uni17B8
+word / shaping test,៣១,,Pass,uni17E3 uni17E1
+word / shaping test,ខែធ្នូ,,Pass,uni17C2 uni1781 uni1792 uni17D21793 uni17BC
+word / shaping test,ឆ្នាំ,,Pass,uni178617B6 uni17D21793 uni17C6
+word / shaping test,២០២៦,,Pass,uni17E2 uni17E0 uni17E2 uni17E6
+English,The quick brown fox jumps over the lazy dog.,en,Pass,latn.uni0054 latn.uni0068 latn.uni0065 space latn.uni0071 latn.uni0075 latn.uni0069 latn.uni0063 latn.uni006B space latn.uni0062 latn.uni0072 latn.uni006F latn.uni0077 latn.uni006E space latn.uni0066 latn.uni006F latn.uni0078 space latn.uni006A latn.uni0075 latn.uni006D latn.uni0070 latn.uni0073 space latn.uni006F latn.uni0076 latn.uni0065 latn.uni0072 space latn.uni0074 latn.uni0068 latn.uni0065 space latn.uni006C latn.uni0061 latn.uni007A latn.uni0079 space latn.uni0064 latn.uni006F latn.uni0067 period
+Khmer / English,កំណត់ហេតុឌីយ៉ា / NadiaNotes ២០២៧ / 2027,,Pass,uni1780 uni17C6 uni178E uni178F uni17CB uni17C1 uni17A0 uni178F uni17BB uni178C uni17B8 uni179917B6 uni17C9 space slash space latn.uni004E latn.uni0061 latn.uni0064 latn.uni0069 latn.uni0061 latn.uni004E latn.uni006F latn.uni0074 latn.uni0065 latn.uni0073 space uni17E2 uni17E0 uni17E2 uni17E7 space slash space latn.uni0032 latn.uni0030 latn.uni0032 latn.uni0037
+French,"L’été à Paris : café, cœur, résumé.",fr,Pass,latn.uni004C quoteright latn.uni00E9 latn.uni0074 latn.uni00E9 space latn.uni00E0 space latn.uni0050 latn.uni0061 latn.uni0072 latn.uni0069 latn.uni0073 space colon space latn.uni0063 latn.uni0061 latn.uni0066 latn.uni00E9 comma space latn.uni0063 uni0153 latn.uni0075 latn.uni0072 comma space latn.uni0072 latn.uni00E9 latn.uni0073 latn.uni0075 latn.uni006D latn.uni00E9 period
+Czech,Příliš žluťoučký kůň úpěl ďábelské ódy.,cs,Pass,latn.uni0050 uni0159 latn.uni00ED latn.uni006C latn.uni0069 uni0161 space uni017E latn.uni006C latn.uni0075 uni0165 latn.uni006F latn.uni0075 uni010D latn.uni006B latn.uni00FD space latn.uni006B uni016F uni0148 space latn.uni00FA latn.uni0070 uni011B latn.uni006C space uni010F latn.uni00E1 latn.uni0062 latn.uni0065 latn.uni006C latn.uni0073 latn.uni006B latn.uni00E9 space latn.uni00F3 latn.uni0064 latn.uni0079 period
+Polish,Zażółć gęślą jaźń.,pl,Pass,latn.uni005A latn.uni0061 uni017C latn.uni00F3 uni0142 uni0107 space latn.uni0067 uni0119 uni015B latn.uni006C uni0105 space latn.uni006A latn.uni0061 uni017A uni0144 period
+Hungarian,Árvíztűrő tükörfúrógép.,hu,Pass,latn.uni00C1 latn.uni0072 latn.uni0076 latn.uni00ED latn.uni007A latn.uni0074 uni0171 latn.uni0072 uni0151 space latn.uni0074 latn.uni00FC latn.uni006B latn.uni00F6 latn.uni0072 latn.uni0066 latn.uni00FA latn.uni0072 latn.uni00F3 latn.uni0067 latn.uni00E9 latn.uni0070 period
+Romanian,"Știință și țară, învățământ.",ro,Pass,uni0218 latn.uni0074 latn.uni0069 latn.uni0069 latn.uni006E uni021B uni0103 space uni0219 latn.uni0069 space uni021B latn.uni0061 latn.uni0072 uni0103 comma space latn.uni00EE latn.uni006E latn.uni0076 uni0103 uni021B uni0103 latn.uni006D latn.uni00E2 latn.uni006E latn.uni0074 period
+Turkish,"Iğdır, İstanbul, şüphe, ıslak.",tr,Pass,latn.uni0049 uni011F latn.uni0064 uni0131 latn.uni0072 comma space uni0130 latn.uni0073 latn.uni0074 latn.uni0061 latn.uni006E latn.uni0062 latn.uni0075 latn.uni006C comma space uni015F latn.uni00FC latn.uni0070 latn.uni0068 latn.uni0065 comma space uni0131 latn.uni0073 latn.uni006C latn.uni0061 latn.uni006B period
+Welsh,"Tŷ gwŷr a ŵyr, Wedi’i wneud.",cy,Pass,latn.uni0054 uni0177 space latn.uni0067 latn.uni0077 uni0177 latn.uni0072 space latn.uni0061 space uni0175 latn.uni0079 latn.uni0072 comma space latn.uni0057 latn.uni0065 latn.uni0064 latn.uni0069 quoteright latn.uni0069 space latn.uni0077 latn.uni006E latn.uni0065 latn.uni0075 latn.uni0064 period
+Latvian,"Ābols, ģimene, bērni, ļaudis.",lv,Pass,uni0100 latn.uni0062 latn.uni006F latn.uni006C latn.uni0073 comma space uni0123 latn.uni0069 latn.uni006D latn.uni0065 latn.uni006E latn.uni0065 comma space latn.uni0062 uni0113 latn.uni0072 latn.uni006E latn.uni0069 comma space uni013C latn.uni0061 latn.uni0075 latn.uni0064 latn.uni0069 latn.uni0073 period
+Lithuanian,"Ąžuolas, šviesa, žodžiai.",lt,Pass,uni0104 uni017E latn.uni0075 latn.uni006F latn.uni006C latn.uni0061 latn.uni0073 comma space uni0161 latn.uni0076 latn.uni0069 latn.uni0065 latn.uni0073 latn.uni0061 comma space uni017E latn.uni006F latn.uni0064 uni017E latn.uni0069 latn.uni0061 latn.uni0069 period
+Maltese,"Għażiż, Ħal, ċkejken, ġurnata.",mt,Pass,latn.uni0047 uni0127 latn.uni0061 uni017C latn.uni0069 uni017C comma space uni0126 latn.uni0061 latn.uni006C comma space uni010B latn.uni006B latn.uni0065 latn.uni006A latn.uni006B latn.uni0065 latn.uni006E comma space uni0121 latn.uni0075 latn.uni0072 latn.uni006E latn.uni0061 latn.uni0074 latn.uni0061 period
+Catalan,l·l L·L col·legi,ca,Pass,latn.uni006C periodcentered.loclCAT latn.uni006C space latn.uni004C periodcentered.loclCAT.case latn.uni004C space latn.uni0063 latn.uni006F latn.uni006C periodcentered.loclCAT latn.uni006C latn.uni0065 latn.uni0067 latn.uni0069
+Dutch,ÍJ́ íj́,nl,Pass,latn.uni00CD latn.uni004A uni0301 space latn.uni00ED uni0237 uni0301
+Combining marks,q́ q̄́ q̧́,en,Pass,latn.uni0071 uni0301 space latn.uni0071 uni0304 uni0301 space latn.uni0071 uni0327 uni0301

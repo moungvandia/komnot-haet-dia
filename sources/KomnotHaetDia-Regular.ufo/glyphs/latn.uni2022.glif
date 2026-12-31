@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="latn.uni2022" format="2">
+  <advance width="288"/>
+  <unicode hex="2022"/>
+  <outline>
+    <contour>
+      <point x="233" y="311" type="line"/>
+      <point x="224" y="301" type="line"/>
+      <point x="201" y="286" type="line"/>
+      <point x="177" y="280" type="line"/>
+      <point x="158" y="286" type="line"/>
+      <point x="152" y="293" type="line"/>
+      <point x="149" y="301" type="line"/>
+      <point x="149" y="311" type="line"/>
+      <point x="153" y="322" type="line"/>
+      <point x="159" y="333" type="line"/>
+      <point x="168" y="343" type="line"/>
+      <point x="191" y="358" type="line"/>
+      <point x="215" y="364" type="line"/>
+      <point x="234" y="358" type="line"/>
+      <point x="240" y="351" type="line"/>
+      <point x="243" y="343" type="line"/>
+      <point x="243" y="333" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.komnothaetdia.originalLSB</key>
+      <integer>149</integer>
+    </dict>
+  </lib>
+</glyph>

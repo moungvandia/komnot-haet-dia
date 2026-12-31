@@ -1,0 +1,59 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni0176" format="2">
+  <advance width="560"/>
+  <unicode hex="0176"/>
+  <outline>
+    <contour>
+      <point x="226" y="658" type="line"/>
+      <point x="257" y="600" type="line"/>
+      <point x="276" y="540" type="line"/>
+      <point x="312" y="448" type="line"/>
+      <point x="335" y="403" type="line"/>
+      <point x="422" y="506" type="line"/>
+      <point x="507" y="619" type="line"/>
+      <point x="570" y="661" type="line"/>
+      <point x="618" y="631" type="line"/>
+      <point x="598" y="560" type="line"/>
+      <point x="522" y="466" type="line"/>
+      <point x="394" y="313" type="line"/>
+      <point x="379" y="307" type="line"/>
+      <point x="382" y="261" type="line"/>
+      <point x="348" y="159" type="line"/>
+      <point x="335" y="93" type="line"/>
+      <point x="301" y="23" type="line"/>
+      <point x="247" y="21" type="line"/>
+      <point x="234" y="92" type="line"/>
+      <point x="258" y="271" type="line"/>
+      <point x="282" y="312" type="line"/>
+      <point x="291" y="324" type="line"/>
+      <point x="248" y="383" type="line"/>
+      <point x="216" y="437" type="line"/>
+      <point x="198" y="476" type="line"/>
+      <point x="181" y="517" type="line"/>
+      <point x="167" y="560" type="line"/>
+      <point x="163" y="634" type="line"/>
+    </contour>
+    <contour>
+      <point x="304" y="731" type="line"/>
+      <point x="316" y="751" type="line"/>
+      <point x="337" y="794" type="line"/>
+      <point x="365" y="831" type="line"/>
+      <point x="428" y="847" type="line"/>
+      <point x="468" y="818" type="line"/>
+      <point x="486" y="786" type="line"/>
+      <point x="494" y="747" type="line"/>
+      <point x="500" y="728" type="line"/>
+      <point x="474" y="708" type="line"/>
+      <point x="429" y="735" type="line"/>
+      <point x="411" y="722" type="line"/>
+      <point x="367" y="701" type="line"/>
+      <point x="347" y="689" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.komnothaetdia.originalLSB</key>
+      <integer>163</integer>
+    </dict>
+  </lib>
+</glyph>

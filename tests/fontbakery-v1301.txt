@@ -1,0 +1,943 @@
+Start ... running 455 individual check executions.
+ >> opentype/gdef_spacing_marks
+    Check glyphs in mark glyph class are non-spacing.
+    with KomnotHaetDia-Bold.ttf
+
+    Rationale:                                                                
+                                                                                
+    Glyphs in the GDEF mark glyph class should be non-spacing.                  
+                                                                                
+    Spacing glyphs in the GDEF mark glyph class may have incorrect anchor       
+    positioning that was only intended for building composite glyphs during     
+    design.                                                                     
+                                                                                
+    More info: https://github.com/fonttools/fontbakery/issues/2877
+
+    WARN The following glyphs seem to be spacing (because they have width > 0   
+         on the hmtx table) so they may be in the GDEF mark glyph class by      
+         mistake, or they should have zero width instead: uni17B4 (U+17B4) and  
+         uni17B5 (U+17B5) [code: spacing-mark-glyphs]                           
+
+    Result: WARN
+
+ >> opentype/gdef_spacing_marks
+    Check glyphs in mark glyph class are non-spacing.
+    with KomnotHaetDia-Regular.ttf
+
+    Rationale:                                                                
+                                                                                
+    Glyphs in the GDEF mark glyph class should be non-spacing.                  
+                                                                                
+    Spacing glyphs in the GDEF mark glyph class may have incorrect anchor       
+    positioning that was only intended for building composite glyphs during     
+    design.                                                                     
+                                                                                
+    More info: https://github.com/fonttools/fontbakery/issues/2877
+
+    WARN The following glyphs seem to be spacing (because they have width > 0   
+         on the hmtx table) so they may be in the GDEF mark glyph class by      
+         mistake, or they should have zero width instead: uni17B4 (U+17B4) and  
+         uni17B5 (U+17B5) [code: spacing-mark-glyphs]                           
+
+    Result: WARN
+
+ >> alt_caron
+    Check accent of Lcaron, dcaron, lcaron, tcaron
+    with KomnotHaetDia-Bold.ttf
+
+    Rationale:                                                                
+                                                                                
+    Lcaron, dcaron, lcaron, tcaron should NOT be composed with quoteright or    
+    quotesingle or comma or caron(comb). It should be composed with a           
+    distinctive glyph which doesn't look like an apostrophe.                    
+                                                                                
+    Source: https://ilovetypography.com/2009/01/24/on-diacritics/               
+    http://diacritics.typo.cz/index.php?id=5                                    
+    https://www.typotheque.com/articles/lcaron                                  
+                                                                                
+    More info: https://github.com/fonttools/fontbakery/issues/3308
+
+    WARN uni010F is decomposed and therefore could not be checked. Please       
+         check manually. [code: decomposed-outline]                             
+    WARN uni013D is decomposed and therefore could not be checked. Please       
+         check manually. [code: decomposed-outline]                             
+    WARN uni013E is decomposed and therefore could not be checked. Please       
+         check manually. [code: decomposed-outline]                             
+    WARN uni0165 is decomposed and therefore could not be checked. Please       
+         check manually. [code: decomposed-outline]                             
+
+    Result: WARN
+
+ >> alt_caron
+    Check accent of Lcaron, dcaron, lcaron, tcaron
+    with KomnotHaetDia-Regular.ttf
+
+    Rationale:                                                                
+                                                                                
+    Lcaron, dcaron, lcaron, tcaron should NOT be composed with quoteright or    
+    quotesingle or comma or caron(comb). It should be composed with a           
+    distinctive glyph which doesn't look like an apostrophe.                    
+                                                                                
+    Source: https://ilovetypography.com/2009/01/24/on-diacritics/               
+    http://diacritics.typo.cz/index.php?id=5                                    
+    https://www.typotheque.com/articles/lcaron                                  
+                                                                                
+    More info: https://github.com/fonttools/fontbakery/issues/3308
+
+    WARN uni010F is decomposed and therefore could not be checked. Please       
+         check manually. [code: decomposed-outline]                             
+    WARN uni013D is decomposed and therefore could not be checked. Please       
+         check manually. [code: decomposed-outline]                             
+    WARN uni013E is decomposed and therefore could not be checked. Please       
+         check manually. [code: decomposed-outline]                             
+    WARN uni0165 is decomposed and therefore could not be checked. Please       
+         check manually. [code: decomposed-outline]                             
+
+    Result: WARN
+
+ >> contour_count
+    Check if each glyph has the recommended amount of contours.
+    with KomnotHaetDia-Bold.ttf
+
+    Rationale:                                                                
+                                                                                
+    Visually QAing thousands of glyphs by hand is tiring. Most glyphs can only  
+    be constructured in a handful of ways. This means a glyph's contour count   
+    will only differ slightly amongst different fonts, e.g a 'g' could either   
+    be 2 or 3 contours, depending on whether its double story or single story.  
+                                                                                
+    However, a quotedbl should have 2 contours, unless the font belongs to a    
+    display family.                                                             
+                                                                                
+    This check currently does not cover variable fonts because there's plenty   
+    of alternative ways of constructing glyphs with multiple outlines for each  
+    feature in a VarFont. The expected contour count data for this check is     
+    currently optimized for the typical construction of glyphs in static        
+    fonts.                                                                      
+                                                                                
+    More info: https://github.com/fonttools/fontbakery/issues/4829
+
+    WARN This check inspects the glyph outlines and detects the total number    
+         of contours in each of them. The expected values are infered from the  
+         typical ammounts of contours observed in a large collection of         
+         reference font families. The divergences listed below may simply       
+         indicate a significantly different design on some of your glyphs. On   
+         the other hand, some of these may flag actual bugs in the font such    
+         as glyphs mapped to an incorrect codepoint. Please consider reviewing  
+         the design and codepoint assignment of these to make sure they are     
+         correct.                                                               
+                                                                                
+         The following glyphs do not have the recommended number of contours:   
+                                                                                
+                                                                                
+          - Glyph name: quotedbl  Contours detected: 1    Expected: 2           
+                                                                                
+          - Glyph name: latn.uni006A  Contours detected: 3    Expected: 2       
+                                                                                
+          - Glyph name: latn.uni00A7  Contours detected: 3    Expected: 2       
+                                                                                
+          - Glyph name: guillemotleft Contours detected: 1    Expected: 2       
+                                                                                
+          - Glyph name: uni00AD   Contours detected: 1    Expected: 0           
+                                                                                
+          - Glyph name: latn.uni00B8  Contours detected: 3    Expected: 1       
+                                                                                
+          - Glyph name: guillemotright    Contours detected: 4    Expected: 2   
+                                                                                
+          - Glyph name: latn.uni00BC  Contours detected: 2    Expected: 3 or    
+          4                                                                     
+                                                                                
+          - Glyph name: latn.uni00BD  Contours detected: 2    Expected: 3       
+                                                                                
+          - Glyph name: latn.uni00BE  Contours detected: 2    Expected: 3 or    
+          4                                                                     
+                                                                                
+          - 52 more.                                                            
+                                                                                
+                                                                                
+         Use -F or --full-lists to disable shortening of long lists. [code:     
+         contour-count]                                                         
+
+    Result: WARN
+
+ >> contour_count
+    Check if each glyph has the recommended amount of contours.
+    with KomnotHaetDia-Regular.ttf
+
+    Rationale:                                                                
+                                                                                
+    Visually QAing thousands of glyphs by hand is tiring. Most glyphs can only  
+    be constructured in a handful of ways. This means a glyph's contour count   
+    will only differ slightly amongst different fonts, e.g a 'g' could either   
+    be 2 or 3 contours, depending on whether its double story or single story.  
+                                                                                
+    However, a quotedbl should have 2 contours, unless the font belongs to a    
+    display family.                                                             
+                                                                                
+    This check currently does not cover variable fonts because there's plenty   
+    of alternative ways of constructing glyphs with multiple outlines for each  
+    feature in a VarFont. The expected contour count data for this check is     
+    currently optimized for the typical construction of glyphs in static        
+    fonts.                                                                      
+                                                                                
+    More info: https://github.com/fonttools/fontbakery/issues/4829
+
+    WARN This check inspects the glyph outlines and detects the total number    
+         of contours in each of them. The expected values are infered from the  
+         typical ammounts of contours observed in a large collection of         
+         reference font families. The divergences listed below may simply       
+         indicate a significantly different design on some of your glyphs. On   
+         the other hand, some of these may flag actual bugs in the font such    
+         as glyphs mapped to an incorrect codepoint. Please consider reviewing  
+         the design and codepoint assignment of these to make sure they are     
+         correct.                                                               
+                                                                                
+         The following glyphs do not have the recommended number of contours:   
+                                                                                
+                                                                                
+          - Glyph name: quotedbl  Contours detected: 1    Expected: 2           
+                                                                                
+          - Glyph name: latn.uni0035  Contours detected: 2    Expected: 1       
+                                                                                
+          - Glyph name: latn.uni003C  Contours detected: 2    Expected: 1       
+                                                                                
+          - Glyph name: latn.uni003E  Contours detected: 2    Expected: 1       
+                                                                                
+          - Glyph name: latn.uni0042  Contours detected: 4    Expected: 2 or    
+          3                                                                     
+                                                                                
+          - Glyph name: latn.uni0045  Contours detected: 2    Expected: 1       
+                                                                                
+          - Glyph name: latn.uni0046  Contours detected: 2    Expected: 1       
+                                                                                
+          - Glyph name: latn.uni0050  Contours detected: 3    Expected: 1 or    
+          2                                                                     
+                                                                                
+          - Glyph name: latn.uni0052  Contours detected: 3    Expected: 1 or    
+          2                                                                     
+                                                                                
+          - Glyph name: latn.uni005B  Contours detected: 2    Expected: 1       
+                                                                                
+          - 72 more.                                                            
+                                                                                
+                                                                                
+         Use -F or --full-lists to disable shortening of long lists. [code:     
+         contour-count]                                                         
+
+    Result: WARN
+
+ >> ligature_carets
+    Are there caret positions declared for every ligature?
+    with KomnotHaetDia-Bold.ttf
+
+    Rationale:                                                                
+                                                                                
+    All ligatures in a font must have corresponding caret (text cursor)         
+    positions defined in the GDEF table, otherwhise, users may experience       
+    issues with caret rendering.                                                
+                                                                                
+    If using GlyphsApp or UFOs, ligature carets can be defined as anchors with  
+    names starting with `caret_`. These can be compiled with fontmake as of     
+    version v2.4.0.                                                             
+                                                                                
+    More info: https://github.com/fonttools/fontbakery/issues/1225
+
+    WARN This font lacks caret position values for ligature glyphs on its GDEF  
+         table. [code: lacks-caret-pos]                                         
+
+    Result: WARN
+
+ >> ligature_carets
+    Are there caret positions declared for every ligature?
+    with KomnotHaetDia-Regular.ttf
+
+    Rationale:                                                                
+                                                                                
+    All ligatures in a font must have corresponding caret (text cursor)         
+    positions defined in the GDEF table, otherwhise, users may experience       
+    issues with caret rendering.                                                
+                                                                                
+    If using GlyphsApp or UFOs, ligature carets can be defined as anchors with  
+    names starting with `caret_`. These can be compiled with fontmake as of     
+    version v2.4.0.                                                             
+                                                                                
+    More info: https://github.com/fonttools/fontbakery/issues/1225
+
+    WARN This font lacks caret position values for ligature glyphs on its GDEF  
+         table. [code: lacks-caret-pos]                                         
+
+    Result: WARN
+
+ >> math_signs_width
+    Check math signs have the same width.
+    with KomnotHaetDia-Bold.ttf
+
+    Rationale:                                                                
+                                                                                
+    It is a common practice to have math signs sharing the same width           
+    (preferably the same width as tabular figures accross the entire font       
+    family).                                                                    
+                                                                                
+    This probably comes from the will to avoid additional tabular math signs    
+    knowing that their design can easily share the same width.                  
+                                                                                
+    More info: https://github.com/fonttools/fontbakery/issues/3832
+
+    WARN The most common width is 488 among a set of 6 math glyphs. The         
+         following math glyphs have a different width, though:                  
+                                                                                
+         Width = 480: latn.uni003C, latn.uni003E, latn.uni00D7 [code:           
+         width-outliers]                                                        
+
+    Result: WARN
+
+ >> math_signs_width
+    Check math signs have the same width.
+    with KomnotHaetDia-Regular.ttf
+
+    Rationale:                                                                
+                                                                                
+    It is a common practice to have math signs sharing the same width           
+    (preferably the same width as tabular figures accross the entire font       
+    family).                                                                    
+                                                                                
+    This probably comes from the will to avoid additional tabular math signs    
+    knowing that their design can easily share the same width.                  
+                                                                                
+    More info: https://github.com/fonttools/fontbakery/issues/3832
+
+    WARN The most common width is 488 among a set of 6 math glyphs. The         
+         following math glyphs have a different width, though:                  
+                                                                                
+         Width = 480: latn.uni003C, latn.uni003E, latn.uni00D7 [code:           
+         width-outliers]                                                        
+
+    Result: WARN
+
+ >> overlapping_path_segments
+    Check there are no overlapping path segments
+    with KomnotHaetDia-Bold.ttf
+
+    Rationale:                                                                
+                                                                                
+    Some rasterizers encounter difficulties when rendering glyphs with          
+    overlapping path segments.                                                  
+                                                                                
+    A path segment is a section of a path defined by two on-curve points. When  
+    two segments share the same coordinates, they are considered overlapping.   
+                                                                                
+    More info: 
+https://github.com/google/fonts/issues/7594#issuecomment-2401909084
+
+    WARN The following glyphs have overlapping path segments:                   
+                                                                                
+                                                                                
+          * uni1786 (U+1786): B<<501.0,354.0>-<502.0,353.0>-<502.0,354.0>>      
+          has the same coordinates as a previous segment.                       
+                                                                                
+          * uni1788 (U+1788): B<<1237.0,515.0>-<1237.0,515.0>-<1237.0,515.0>>   
+          has the same coordinates as a previous segment.                       
+                                                                                
+          * uni1788 (U+1788): B<<1238.0,515.0>-<1238.0,515.0>-<1237.0,515.0>>   
+          has the same coordinates as a previous segment.                       
+                                                                                
+          * uni1788 (U+1788): B<<308.0,285.0>-<308.0,285.0>-<307.0,285.0>>      
+          has the same coordinates as a previous segment.                       
+                                                                                
+          * uni178D (U+178D): B<<641.0,260.0>-<641.0,260.0>-<641.0,260.0>>      
+          has the same coordinates as a previous segment.                       
+                                                                                
+          * uni178D (U+178D): B<<505.0,192.0>-<505.0,192.0>-<505.0,192.0>>      
+          has the same coordinates as a previous segment.                       
+                                                                                
+          * uni178D (U+178D): B<<505.0,192.0>-<505.0,192.0>-<505.0,192.0>>      
+          has the same coordinates as a previous segment.                       
+                                                                                
+          * uni178E (U+178E): B<<888.0,493.0>-<888.0,493.0>-<887.0,493.0>>      
+          has the same coordinates as a previous segment.                       
+                                                                                
+          * uni178E (U+178E): B<<305.0,285.0>-<305.0,285.0>-<305.0,285.0>>      
+          has the same coordinates as a previous segment.                       
+                                                                                
+          * uni178E (U+178E): B<<563.0,116.0>-<563.0,116.0>-<563.0,116.0>>      
+          has the same coordinates as a previous segment.                       
+                                                                                
+          * 206 more.                                                           
+                                                                                
+                                                                                
+         Use -F or --full-lists to disable shortening of long lists. [code:     
+         overlapping-path-segments]                                             
+
+    Result: WARN
+
+ >> soft_hyphen
+    Does the font contain a soft hyphen?
+    with KomnotHaetDia-Bold.ttf
+
+    Rationale:                                                                
+                                                                                
+    The 'Soft Hyphen' character (codepoint 0x00AD) is used to mark a            
+    hyphenation possibility within a word in the absence of or overriding       
+    dictionary hyphenation.                                                     
+                                                                                
+    It is sometimes designed empty with no width (such as a control             
+    character), sometimes the same as the traditional hyphen, sometimes double  
+    encoded with the hyphen.                                                    
+                                                                                
+    That being said, it is recommended to not include it in the font at all,    
+    because discretionary hyphenation should be handled at the level of the     
+    shaping engine, not the font. Also, even if present, the software would     
+    not display that character.                                                 
+                                                                                
+    More discussion at:                                                         
+    https://typedrawers.com/discussion/2046/special-dash-things-softhyphen-hor  
+    izontalbar                                                                  
+                                                                                
+    More info: https://github.com/fonttools/fontbakery/issues/4046
+               https://github.com/fonttools/fontbakery/issues/3486
+
+    WARN This font has a 'Soft Hyphen' character. [code: softhyphen]            
+
+    Result: WARN
+
+ >> overlapping_path_segments
+    Check there are no overlapping path segments
+    with KomnotHaetDia-Regular.ttf
+
+    Rationale:                                                                
+                                                                                
+    Some rasterizers encounter difficulties when rendering glyphs with          
+    overlapping path segments.                                                  
+                                                                                
+    A path segment is a section of a path defined by two on-curve points. When  
+    two segments share the same coordinates, they are considered overlapping.   
+                                                                                
+    More info: 
+https://github.com/google/fonts/issues/7594#issuecomment-2401909084
+
+    WARN The following glyphs have overlapping path segments:                   
+                                                                                
+                                                                                
+          * latn.uni0042 (U+0042): L<<240.0,324.0>--<240.0,324.0>> has the      
+          same coordinates as a previous segment.                               
+                                                                                
+          * uni1E9E (U+1E9E): L<<384.0,329.0>--<384.0,329.0>> has the same      
+          coordinates as a previous segment. [code:                             
+          overlapping-path-segments]                                            
+                                                                                
+
+    Result: WARN
+
+ >> soft_hyphen
+    Does the font contain a soft hyphen?
+    with KomnotHaetDia-Regular.ttf
+
+    Rationale:                                                                
+                                                                                
+    The 'Soft Hyphen' character (codepoint 0x00AD) is used to mark a            
+    hyphenation possibility within a word in the absence of or overriding       
+    dictionary hyphenation.                                                     
+                                                                                
+    It is sometimes designed empty with no width (such as a control             
+    character), sometimes the same as the traditional hyphen, sometimes double  
+    encoded with the hyphen.                                                    
+                                                                                
+    That being said, it is recommended to not include it in the font at all,    
+    because discretionary hyphenation should be handled at the level of the     
+    shaping engine, not the font. Also, even if present, the software would     
+    not display that character.                                                 
+                                                                                
+    More discussion at:                                                         
+    https://typedrawers.com/discussion/2046/special-dash-things-softhyphen-hor  
+    izontalbar                                                                  
+                                                                                
+    More info: https://github.com/fonttools/fontbakery/issues/4046
+               https://github.com/fonttools/fontbakery/issues/3486
+
+    WARN This font has a 'Soft Hyphen' character. [code: softhyphen]            
+
+    Result: WARN
+
+ >> unreachable_glyphs
+    Check font contains no unreachable glyphs
+    with KomnotHaetDia-Bold.ttf
+
+    Rationale:                                                                
+                                                                                
+    Glyphs are either accessible directly through Unicode codepoints or         
+    through substitution rules.                                                 
+                                                                                
+    In Color Fonts, glyphs are also referenced by the COLR table. And           
+    mathematical fonts also reference glyphs via the MATH table.                
+                                                                                
+    Any glyphs not accessible by these means are redundant and serve only to    
+    increase the font's file size.                                              
+                                                                                
+    More info: https://github.com/fonttools/fontbakery/issues/3160
+
+    WARN The following glyphs could not be reached by codepoint or              
+         substitution rules:                                                    
+                                                                                
+                                                                                
+          - caroncomb.alt                                                       
+                                                                                
+                                                                                
+         [code: unreachable-glyphs]                                             
+
+    Result: WARN
+
+ >> unreachable_glyphs
+    Check font contains no unreachable glyphs
+    with KomnotHaetDia-Regular.ttf
+
+    Rationale:                                                                
+                                                                                
+    Glyphs are either accessible directly through Unicode codepoints or         
+    through substitution rules.                                                 
+                                                                                
+    In Color Fonts, glyphs are also referenced by the COLR table. And           
+    mathematical fonts also reference glyphs via the MATH table.                
+                                                                                
+    Any glyphs not accessible by these means are redundant and serve only to    
+    increase the font's file size.                                              
+                                                                                
+    More info: https://github.com/fonttools/fontbakery/issues/3160
+
+    WARN The following glyphs could not be reached by codepoint or              
+         substitution rules:                                                    
+                                                                                
+                                                                                
+          - caroncomb.alt                                                       
+                                                                                
+                                                                                
+         [code: unreachable-glyphs]                                             
+
+    Result: WARN
+
+ >> googlefonts/article/images
+    Validate size, and resolution of article images, and ensure article page has
+minimum length and includes visual assets.
+    with KomnotHaetDia-Bold.ttf
+
+    Rationale:                                                                
+                                                                                
+    The purpose of this check is to ensure images (either raster or vector      
+    files) are not excessively large in filesize and resolution.                
+                                                                                
+    These constraints are loosely based on infrastructure limitations under     
+    default configurations.                                                     
+                                                                                
+    It also ensures that the article page has a minimum length and includes at  
+    least one visual asset.                                                     
+                                                                                
+    More info: https://github.com/fonttools/fontbakery/issues/4594
+
+    WARN Family metadata at Komnot-Haet-Dia/fonts/ttf does not have an          
+         article. [code: lacks-article]                                         
+
+    Result: WARN
+
+ >> googlefonts/article/images
+    Validate size, and resolution of article images, and ensure article page has
+minimum length and includes visual assets.
+    with KomnotHaetDia-Regular.ttf
+
+    Rationale:                                                                
+                                                                                
+    The purpose of this check is to ensure images (either raster or vector      
+    files) are not excessively large in filesize and resolution.                
+                                                                                
+    These constraints are loosely based on infrastructure limitations under     
+    default configurations.                                                     
+                                                                                
+    It also ensures that the article page has a minimum length and includes at  
+    least one visual asset.                                                     
+                                                                                
+    More info: https://github.com/fonttools/fontbakery/issues/4594
+
+    WARN Family metadata at Komnot-Haet-Dia/fonts/ttf does not have an          
+         article. [code: lacks-article]                                         
+
+    Result: WARN
+
+ >> googlefonts/metadata/unreachable_subsetting
+    Check for codepoints not covered by METADATA subsets.
+    with KomnotHaetDia-Bold.ttf
+
+    Rationale:                                                                
+                                                                                
+    This check ensures that all encoded glyphs in the font are covered by a     
+    subset declared in the METADATA.pb. Google Fonts splits the font into a     
+    set of subset fonts based on the contents of the `subsets` field and the    
+    subset definitions in the `glyphsets` repository.                           
+                                                                                
+    Any encoded glyphs which are not by any of these subset definitions will    
+    not be served in the subsetted fonts, and so will be unreachable to the     
+    end user.                                                                   
+                                                                                
+    More info: https://github.com/fonttools/fontbakery/issues/4097
+               https://github.com/fonttools/fontbakery/pull/4273
+
+    WARN The following codepoints supported by the font are not covered by any  
+         subsets defined in the font's metadata file, and will never be         
+         served. You can solve this by either manually adding additional        
+         subset declarations to METADATA.pb, or by editing the glyphset         
+         definitions.                                                           
+                                                                                
+          • U+02D8 BREVE: try adding one of: canadian-aboriginal, yi            
+          • U+02D9 DOT ABOVE: try adding one of: canadian-aboriginal, yi        
+          • U+02DB OGONEK: try adding one of: canadian-aboriginal, yi           
+          • U+0302 COMBINING CIRCUMFLEX ACCENT: try adding one of: tifinagh,    
+            coptic, math, cherokee                                              
+          • U+0306 COMBINING BREVE: try adding one of: tifinagh, old-permic     
+          • U+0307 COMBINING DOT ABOVE: try adding one of: malayalam,           
+            duployan, tai-le, todhri, math, syriac, tifinagh, coptic,           
+            canadian-aboriginal, old-permic, hebrew                             
+          • U+030A COMBINING RING ABOVE: try adding one of: syriac, duployan    
+          • U+030B COMBINING DOUBLE ACUTE ACCENT: try adding one of: cherokee,  
+            osage                                                               
+          • U+030C COMBINING CARON: try adding one of: cherokee, tai-le         
+          • U+0326 COMBINING COMMA BELOW: try adding math 5 more.               
+                                                                                
+         Use -F or --full-lists to disable shortening of long lists.            
+                                                                                
+         Or you can add the above codepoints to one of the subsets supported    
+         by the font: khmer, latin, latin-ext [code: unreachable-subsetting]    
+
+    Result: WARN
+
+ >> googlefonts/metadata/unreachable_subsetting
+    Check for codepoints not covered by METADATA subsets.
+    with KomnotHaetDia-Regular.ttf
+
+    Rationale:                                                                
+                                                                                
+    This check ensures that all encoded glyphs in the font are covered by a     
+    subset declared in the METADATA.pb. Google Fonts splits the font into a     
+    set of subset fonts based on the contents of the `subsets` field and the    
+    subset definitions in the `glyphsets` repository.                           
+                                                                                
+    Any encoded glyphs which are not by any of these subset definitions will    
+    not be served in the subsetted fonts, and so will be unreachable to the     
+    end user.                                                                   
+                                                                                
+    More info: https://github.com/fonttools/fontbakery/issues/4097
+               https://github.com/fonttools/fontbakery/pull/4273
+
+    WARN The following codepoints supported by the font are not covered by any  
+         subsets defined in the font's metadata file, and will never be         
+         served. You can solve this by either manually adding additional        
+         subset declarations to METADATA.pb, or by editing the glyphset         
+         definitions.                                                           
+                                                                                
+          • U+02D8 BREVE: try adding one of: canadian-aboriginal, yi            
+          • U+02D9 DOT ABOVE: try adding one of: canadian-aboriginal, yi        
+          • U+02DB OGONEK: try adding one of: canadian-aboriginal, yi           
+          • U+0302 COMBINING CIRCUMFLEX ACCENT: try adding one of: tifinagh,    
+            coptic, math, cherokee                                              
+          • U+0306 COMBINING BREVE: try adding one of: tifinagh, old-permic     
+          • U+0307 COMBINING DOT ABOVE: try adding one of: malayalam,           
+            duployan, tai-le, todhri, math, syriac, tifinagh, coptic,           
+            canadian-aboriginal, old-permic, hebrew                             
+          • U+030A COMBINING RING ABOVE: try adding one of: syriac, duployan    
+          • U+030B COMBINING DOUBLE ACUTE ACCENT: try adding one of: cherokee,  
+            osage                                                               
+          • U+030C COMBINING CARON: try adding one of: cherokee, tai-le         
+          • U+0326 COMBINING COMMA BELOW: try adding math 5 more.               
+                                                                                
+         Use -F or --full-lists to disable shortening of long lists.            
+                                                                                
+         Or you can add the above codepoints to one of the subsets supported    
+         by the font: khmer, latin, latin-ext [code: unreachable-subsetting]    
+
+    Result: WARN
+
+ >> outline_jaggy_segments
+    Do outlines contain any jaggy segments?
+    with KomnotHaetDia-Bold.ttf
+
+    Rationale:                                                                
+                                                                                
+    This check heuristically detects outline segments which form a              
+    particularly small angle, indicative of an outline error. This may cause    
+    false positives in cases such as extreme ink traps, so should be regarded   
+    as advisory and backed up by manual inspection.                             
+                                                                                
+    More info: https://github.com/fonttools/fontbakery/issues/3064
+
+    WARN The following glyphs have jaggy segments:                              
+                                                                                
+                                                                                
+          * latn.uni00A2 (U+00A2):                                              
+          L<<171.0,131.0>--<200.0,284.0>>/L<<200.0,284.0>--<187.0,253.0>> =     
+          12.018311786131804                                                    
+                                                                                
+          * latn.uni00A7 (U+00A7):                                              
+          L<<350.0,303.0>--<355.0,280.0>>/L<<355.0,280.0>--<351.0,302.0>> =     
+          1.9599272591263646                                                    
+                                                                                
+          * latn.uni00B8 (U+00B8):                                              
+          L<<141.0,-36.0>--<145.0,-40.0>>/L<<145.0,-40.0>--<140.0,-37.0>> =     
+          14.036243467926484                                                    
+                                                                                
+          * latn.uni00C7 (U+00C7):                                              
+          L<<348.0,-101.0>--<352.0,-105.0>>/L<<352.0,-105.0>--<347.0,-102.0>>   
+          = 14.036243467926484                                                  
+                                                                                
+          * latn.uni00E7 (U+00E7):                                              
+          L<<260.0,-91.0>--<264.0,-95.0>>/L<<264.0,-95.0>--<259.0,-92.0>> =     
+          14.036243467926484                                                    
+                                                                                
+          * latn.uni00EC (U+00EC):                                              
+          L<<200.0,91.0>--<188.0,84.0>>/L<<188.0,84.0>--<203.0,90.0>> =         
+          8.45502767717748                                                      
+                                                                                
+          * latn.uni00ED (U+00ED):                                              
+          L<<200.0,91.0>--<188.0,84.0>>/L<<188.0,84.0>--<203.0,90.0>> =         
+          8.45502767717748                                                      
+                                                                                
+          * uni0122 (U+0122):                                                   
+          L<<366.0,-92.0>--<370.0,-96.0>>/L<<370.0,-96.0>--<365.0,-93.0>> =     
+          14.036243467926484                                                    
+                                                                                
+          * uni0127 (U+0127):                                                   
+          L<<299.0,525.0>--<308.0,528.0>>/L<<308.0,528.0>--<301.0,527.0>> =     
+          10.304846468765973                                                    
+                                                                                
+          * uni0127 (U+0127):                                                   
+          L<<381.0,544.0>--<348.0,537.0>>/L<<348.0,537.0>--<370.0,537.0>> =     
+          11.976132444203364                                                    
+                                                                                
+          * 123 more.                                                           
+                                                                                
+                                                                                
+         Use -F or --full-lists to disable shortening of long lists. [code:     
+         found-jaggy-segments]                                                  
+
+    Result: WARN
+
+ >> outline_semi_vertical
+    Do outlines contain any semi-vertical or semi-horizontal lines?
+    with KomnotHaetDia-Bold.ttf
+
+    Rationale:                                                                
+                                                                                
+    This check detects line segments which are nearly, but not quite, exactly   
+    horizontal or vertical. Sometimes such lines are created by design, but     
+    often they are indicative of a design error.                                
+                                                                                
+    This check is disabled for italic styles, which often contain               
+    nearly-upright lines.                                                       
+                                                                                
+    More info: https://github.com/fonttools/fontbakery/pull/3088
+
+    WARN The following glyphs have semi-vertical/semi-horizontal lines:         
+                                                                                
+                                                                                
+          * latn.uni00C6 (U+00C6): L<<546.0,688.0>--<802.0,687.0>> [code:       
+          found-semi-vertical]                                                  
+                                                                                
+
+    Result: WARN
+
+ >> outline_semi_vertical
+    Do outlines contain any semi-vertical or semi-horizontal lines?
+    with KomnotHaetDia-Regular.ttf
+
+    Rationale:                                                                
+                                                                                
+    This check detects line segments which are nearly, but not quite, exactly   
+    horizontal or vertical. Sometimes such lines are created by design, but     
+    often they are indicative of a design error.                                
+                                                                                
+    This check is disabled for italic styles, which often contain               
+    nearly-upright lines.                                                       
+                                                                                
+    More info: https://github.com/fonttools/fontbakery/pull/3088
+
+    WARN The following glyphs have semi-vertical/semi-horizontal lines:         
+                                                                                
+                                                                                
+          * latn.uni00C6 (U+00C6): L<<545.0,670.0>--<799.0,669.0>> [code:       
+          found-semi-vertical]                                                  
+                                                                                
+
+    Result: WARN
+
+ >> outline_jaggy_segments
+    Do outlines contain any jaggy segments?
+    with KomnotHaetDia-Regular.ttf
+
+    Rationale:                                                                
+                                                                                
+    This check heuristically detects outline segments which form a              
+    particularly small angle, indicative of an outline error. This may cause    
+    false positives in cases such as extreme ink traps, so should be regarded   
+    as advisory and backed up by manual inspection.                             
+                                                                                
+    More info: https://github.com/fonttools/fontbakery/issues/3064
+
+    WARN The following glyphs have jaggy segments:                              
+                                                                                
+                                                                                
+          * latn.uni0035 (U+0035):                                              
+          L<<313.0,599.0>--<283.0,591.0>>/L<<283.0,591.0>--<308.0,594.0>> =     
+          8.088643765506582                                                     
+                                                                                
+          * latn.uni003C (U+003C):                                              
+          L<<206.0,318.0>--<182.0,332.0>>/L<<182.0,332.0>--<204.0,314.0>> =     
+          9.03296969897109                                                      
+                                                                                
+          * latn.uni003E (U+003E):                                              
+          L<<393.0,318.0>--<411.0,307.0>>/L<<411.0,307.0>--<394.0,319.0>> =     
+          3.7880273533540905                                                    
+                                                                                
+          * latn.uni0045 (U+0045):                                              
+          L<<168.0,58.0>--<139.0,60.0>>/L<<139.0,60.0>--<198.0,52.0>> =         
+          3.7766395710932485                                                    
+                                                                                
+          * latn.uni0045 (U+0045):                                              
+          L<<283.0,600.0>--<257.0,592.0>>/L<<257.0,592.0>--<276.0,593.0>> =     
+          14.089941464869034                                                    
+                                                                                
+          * latn.uni0046 (U+0046):                                              
+          L<<273.0,601.0>--<254.0,597.0>>/L<<254.0,597.0>--<271.0,598.0>> =     
+          8.52219737619817                                                      
+                                                                                
+          * latn.uni005B (U+005B):                                              
+          L<<272.0,626.0>--<243.0,626.0>>/L<<243.0,626.0>--<267.0,621.0>> =     
+          11.768288932020628                                                    
+                                                                                
+          * latn.uni005D (U+005D):                                              
+          L<<150.0,9.0>--<180.0,10.0>>/L<<180.0,10.0>--<156.0,15.0>> =          
+          13.677441365017005                                                    
+                                                                                
+          * latn.uni0064 (U+0064):                                              
+          L<<417.0,83.0>--<408.0,74.0>>/L<<408.0,74.0>--<416.0,79.0>> =         
+          12.994616791916512                                                    
+                                                                                
+          * latn.uni00AE (U+00AE):                                              
+          L<<422.0,494.0>--<412.0,485.0>>/L<<412.0,485.0>--<425.0,494.0>> =     
+          7.292058964582629                                                     
+                                                                                
+          * 36 more.                                                            
+                                                                                
+                                                                                
+         Use -F or --full-lists to disable shortening of long lists. [code:     
+         found-jaggy-segments]                                                  
+
+    Result: WARN
+
+ >> googlefonts/vertical_metrics
+    Check font follows the Google Fonts vertical metric schema
+    with KomnotHaetDia-Bold.ttf
+
+    Rationale:                                                                
+                                                                                
+    This check generally enforces Google Fonts’ vertical metrics                
+    specifications. In particular: * lineGap must be 0 * Sum of hhea ascender   
+    + abs(descender) + linegap must be between 120% and 200% of UPM * Warning   
+    if sum is over 150% of UPM                                                  
+                                                                                
+    The threshold levels 150% (WARN) and 200% (FAIL) are somewhat arbitrarily   
+    chosen and may hint at a glaring mistake in the metrics calculations or     
+    UPM settings.                                                               
+                                                                                
+    Our documentation includes further information:                             
+    https://github.com/googlefonts/gf-docs/tree/main/VerticalMetrics            
+                                                                                
+    More info: https://github.com/fonttools/fontbakery/pull/3762
+               https://github.com/fonttools/fontbakery/pull/3921
+
+    WARN We recommend the absolute sum of the hhea metrics should be between    
+         1.2-1.5x of the font's upm. This font has 2.0x (2000) [code:           
+         bad-hhea-range]                                                        
+
+    Result: WARN
+
+ >> googlefonts/vertical_metrics
+    Check font follows the Google Fonts vertical metric schema
+    with KomnotHaetDia-Regular.ttf
+
+    Rationale:                                                                
+                                                                                
+    This check generally enforces Google Fonts’ vertical metrics                
+    specifications. In particular: * lineGap must be 0 * Sum of hhea ascender   
+    + abs(descender) + linegap must be between 120% and 200% of UPM * Warning   
+    if sum is over 150% of UPM                                                  
+                                                                                
+    The threshold levels 150% (WARN) and 200% (FAIL) are somewhat arbitrarily   
+    chosen and may hint at a glaring mistake in the metrics calculations or     
+    UPM settings.                                                               
+                                                                                
+    Our documentation includes further information:                             
+    https://github.com/googlefonts/gf-docs/tree/main/VerticalMetrics            
+                                                                                
+    More info: https://github.com/fonttools/fontbakery/pull/3762
+               https://github.com/fonttools/fontbakery/pull/3921
+
+    WARN We recommend the absolute sum of the hhea metrics should be between    
+         1.2-1.5x of the font's upm. This font has 2.0x (2000) [code:           
+         bad-hhea-range]                                                        
+
+    Result: WARN
+
+
+Total:
+    ERROR: 0
+    FATAL: 0
+    FAIL: 0
+    WARN: 26
+    INFO: 15
+    SKIP: 220
+    PASS: 194
+
+
+
+    Meaning of check results:
+
+    An ERROR is something wrong with FontBakery itself, possibly a bug.
+    A  FATAL is an extremely severe issue that must be addressed immediately.
+    A  FAIL is a problem with the font that must be fixed.
+    A  WARN is something that you should consider addressing.
+    An INFO result simply prints something useful. Typically stats.
+    A  PASS means the font looks good for the given checking routine.
+And a  SKIP happens when the check does not apply to the given font.
+
+    If you get ERRORs, please help us improve the tool by reporting them at
+    https://github.com/fonttools/fontbakery/issues (but other kinds of bug
+    reports and/or feature requests are also always welcome, of course!)
+
+
+
+
+                           ,@.
+                         ,@.@@,.
+                   ,@@,.@@@.  @.@@@,.
+                 ,@@. @@@.     @@. @@,.
+         ,@@@.@,.@.              @.  @@@@,.@.@@,.
+    ,@@.@.     @@.@@.            @,.    .@’ @’  @@,
+  ,@@. @.          .@@.@@@.  @@’                  @,
+ ,@.  @@.                                          @,
+ @.     @,@@,.     ,                             .@@,
+ @,.       .@,@@,.         .@@,.  ,       .@@,  @, @,
+ @.                             .@. @ @@,.    ,      @
+  @,.@@.     @,.      @@,.      @.           @,.    @’
+   @@||@,.  @’@,.       @@,.  @@ @,.        @’@@,  @’
+      \\@@@@’  @,.      @’@@@@’   @@,.   @@@’ //@@@’
+       |||||||| @@,.  @@’ |||||||  |@@@|@||  ||
+        \\\\\\\  ||@@@||  |||||||  |||||||  //
+         |||||||  ||||||  ||||||   ||||||  ||
+          \\\\\\  ||||||  ||||||  ||||||  //
+           ||||||  |||||  |||||   |||||  ||
+            \\\\\  |||||  |||||  |||||  //
+             |||||  ||||  |||||  ||||  ||
+              \\\\  ||||  ||||  ||||  //
+               ||||||||||||||||||||||||
+
+         No check is failing. Get a cupcake!
+       <<Art by Tony de Marco, July 26, 2018>>
+
+DONE!
+A report in JSON format has been saved to "Komnot-Haet-Dia/tests/fontbakery-v1301.json"
+  [] 0%

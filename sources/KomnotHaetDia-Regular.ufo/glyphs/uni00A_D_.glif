@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni00AD" format="2">
+  <advance width="292"/>
+  <unicode hex="00AD"/>
+  <outline>
+    <contour>
+      <point x="90" y="278" type="qcurve"/>
+      <point x="95" y="310"/>
+      <point x="96" y="311" type="qcurve"/>
+      <point x="97" y="312"/>
+      <point x="202" y="312" type="qcurve"/>
+      <point x="307" y="312"/>
+      <point x="307" y="308" type="qcurve"/>
+      <point x="307" y="303"/>
+      <point x="300" y="270" type="qcurve"/>
+      <point x="293" y="237"/>
+      <point x="292" y="236" type="qcurve"/>
+      <point x="291" y="235"/>
+      <point x="188" y="235" type="qcurve"/>
+      <point x="84" y="235"/>
+      <point x="84" y="240" type="qcurve"/>
+      <point x="84" y="245"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.komnothaetdia.originalLSB</key>
+      <integer>84</integer>
+    </dict>
+  </lib>
+</glyph>

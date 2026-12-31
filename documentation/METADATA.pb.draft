@@ -1,0 +1,33 @@
+# Draft only. Google Fonts maintainers generate or review final METADATA.pb.
+# Repository exists; final commit, public status and date_added pending.
+name: "Komnot Haet Dia"
+designer: "Vandy Moung"
+license: "OFL"
+category: "DISPLAY"
+fonts {
+  name: "Komnot Haet Dia"
+  style: "normal"
+  weight: 400
+  filename: "KomnotHaetDia-Regular.ttf"
+  post_script_name: "KomnotHaetDia-Regular"
+  full_name: "Komnot Haet Dia Regular"
+  copyright: "Copyright 2026 The Komnot Haet Dia Project Authors (https://github.com/moungvandia/komnot-haet-dia). Copyright 2016 Google Inc. All Rights Reserved. Copyright 2015 Google LLC. All Rights Reserved."
+}
+fonts {
+  name: "Komnot Haet Dia"
+  style: "normal"
+  weight: 700
+  filename: "KomnotHaetDia-Bold.ttf"
+  post_script_name: "KomnotHaetDia-Bold"
+  full_name: "Komnot Haet Dia Bold"
+  copyright: "Copyright 2026 The Komnot Haet Dia Project Authors (https://github.com/moungvandia/komnot-haet-dia). Copyright 2016 Google Inc. All Rights Reserved. Copyright 2015 Google LLC. All Rights Reserved."
+}
+subsets: "khmer"
+subsets: "latin"
+subsets: "menu"
+primary_script: "Khmr"
+primary_language: "km_Khmr"
+
+source {
+  repository_url: "https://github.com/moungvandia/komnot-haet-dia"
+}

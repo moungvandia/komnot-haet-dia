@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="periodcentered.loclCAT.case" format="2">
+  <advance width="272"/>
+  <outline>
+    <contour>
+      <point x="225" y="356" type="line"/>
+      <point x="216" y="346" type="line"/>
+      <point x="193" y="331" type="line"/>
+      <point x="169" y="325" type="line"/>
+      <point x="150" y="331" type="line"/>
+      <point x="144" y="338" type="line"/>
+      <point x="141" y="346" type="line"/>
+      <point x="141" y="356" type="line"/>
+      <point x="145" y="367" type="line"/>
+      <point x="151" y="378" type="line"/>
+      <point x="160" y="388" type="line"/>
+      <point x="183" y="403" type="line"/>
+      <point x="207" y="409" type="line"/>
+      <point x="226" y="403" type="line"/>
+      <point x="232" y="396" type="line"/>
+      <point x="235" y="388" type="line"/>
+      <point x="235" y="378" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.komnothaetdia.originalLSB</key>
+      <integer>141</integer>
+    </dict>
+  </lib>
+</glyph>

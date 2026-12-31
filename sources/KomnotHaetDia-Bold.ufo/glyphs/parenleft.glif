@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="parenleft" format="2">
+  <advance width="296"/>
+  <unicode hex="0028"/>
+  <outline>
+    <contour>
+      <point x="381" y="663" type="line"/>
+      <point x="350" y="595" type="line"/>
+      <point x="327" y="561" type="line"/>
+      <point x="309" y="528" type="line"/>
+      <point x="280" y="457" type="line"/>
+      <point x="263" y="403" type="line"/>
+      <point x="247" y="329" type="line"/>
+      <point x="233" y="230" type="line"/>
+      <point x="229" y="145" type="line"/>
+      <point x="231" y="52" type="line"/>
+      <point x="221" y="-1" type="line"/>
+      <point x="219" y="-35" type="line"/>
+      <point x="157" y="-57" type="line"/>
+      <point x="110" y="19" type="line"/>
+      <point x="99" y="70" type="line"/>
+      <point x="91" y="118" type="line"/>
+      <point x="86" y="166" type="line"/>
+      <point x="86" y="263" type="line"/>
+      <point x="95" y="333" type="line"/>
+      <point x="112" y="403" type="line"/>
+      <point x="127" y="448" type="line"/>
+      <point x="156" y="513" type="line"/>
+      <point x="190" y="576" type="line"/>
+      <point x="243" y="657" type="line"/>
+      <point x="308" y="713" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.komnothaetdia.originalLSB</key>
+      <integer>86</integer>
+    </dict>
+  </lib>
+</glyph>

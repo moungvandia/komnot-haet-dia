@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="caroncomb.alt" format="2">
+  <outline>
+    <contour>
+      <point x="30" y="143" type="line"/>
+      <point x="46" y="127" type="line"/>
+      <point x="59" y="100" type="line"/>
+      <point x="56" y="69" type="line"/>
+      <point x="47" y="37" type="line"/>
+      <point x="18" y="15" type="line"/>
+      <point x="-13" y="0" type="line"/>
+      <point x="-59" y="34" type="line"/>
+      <point x="-55" y="61" type="line"/>
+      <point x="-58" y="78" type="line"/>
+      <point x="-35" y="99" type="line"/>
+      <point x="-30" y="115" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.komnothaetdia.originalLSB</key>
+      <integer>-59</integer>
+    </dict>
+  </lib>
+</glyph>

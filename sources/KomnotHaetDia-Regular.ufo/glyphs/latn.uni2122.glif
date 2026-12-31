@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="latn.uni2122" format="2">
+  <advance width="808"/>
+  <unicode hex="2122"/>
+  <outline>
+    <contour>
+      <point x="425" y="358" type="line"/>
+      <point x="421" y="423" type="line"/>
+      <point x="455" y="616" type="line"/>
+      <point x="509" y="678" type="line"/>
+      <point x="557" y="642" type="line"/>
+      <point x="627" y="513" type="line"/>
+      <point x="741" y="652" type="line"/>
+      <point x="814" y="664" type="line"/>
+      <point x="852" y="616" type="line"/>
+      <point x="808" y="423" type="line"/>
+      <point x="773" y="358" type="line"/>
+      <point x="728" y="358" type="line"/>
+      <point x="716" y="423" type="line"/>
+      <point x="719" y="447" type="line"/>
+      <point x="687" y="407" type="line"/>
+      <point x="620" y="386" type="line"/>
+      <point x="579" y="416" type="line"/>
+      <point x="540" y="493" type="line"/>
+      <point x="527" y="423" type="line"/>
+      <point x="500" y="358" type="line"/>
+    </contour>
+    <contour>
+      <point x="189" y="659" type="line"/>
+      <point x="255" y="670" type="line"/>
+      <point x="320" y="676" type="line"/>
+      <point x="363" y="677" type="line"/>
+      <point x="384" y="676" type="line"/>
+      <point x="424" y="660" type="line"/>
+      <point x="444" y="654" type="line"/>
+      <point x="438" y="622" type="line"/>
+      <point x="370" y="600" type="line"/>
+      <point x="351" y="600" type="line"/>
+      <point x="351" y="595" type="line"/>
+      <point x="354" y="573" type="line"/>
+      <point x="351" y="530" type="line"/>
+      <point x="347" y="487" type="line"/>
+      <point x="332" y="423" type="line"/>
+      <point x="300" y="380" type="line"/>
+      <point x="286" y="358" type="line"/>
+      <point x="239" y="358" type="line"/>
+      <point x="233" y="380" type="line"/>
+      <point x="216" y="423" type="line"/>
+      <point x="225" y="487" type="line"/>
+      <point x="248" y="573" type="line"/>
+      <point x="262" y="604" type="line"/>
+      <point x="243" y="606" type="line"/>
+      <point x="223" y="611" type="line"/>
+      <point x="181" y="617" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.komnothaetdia.originalLSB</key>
+      <integer>181</integer>
+    </dict>
+  </lib>
+</glyph>

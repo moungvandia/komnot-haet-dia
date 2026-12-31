@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="quotedbl" format="2">
+  <advance width="344"/>
+  <unicode hex="0022"/>
+  <outline>
+    <contour>
+      <point x="271" y="646" type="line"/>
+      <point x="278" y="624" type="line"/>
+      <point x="279" y="631" type="line"/>
+      <point x="297" y="647" type="line"/>
+      <point x="318" y="662" type="line"/>
+      <point x="393" y="646" type="line"/>
+      <point x="400" y="624" type="line"/>
+      <point x="403" y="603" type="line"/>
+      <point x="377" y="568" type="line"/>
+      <point x="354" y="553" type="line"/>
+      <point x="336" y="536" type="line"/>
+      <point x="287" y="548" type="line"/>
+      <point x="283" y="569" type="line"/>
+      <point x="276" y="591" type="line"/>
+      <point x="276" y="592" type="line"/>
+      <point x="272" y="585" type="line"/>
+      <point x="259" y="568" type="line"/>
+      <point x="218" y="536" type="line"/>
+      <point x="165" y="548" type="line"/>
+      <point x="161" y="569" type="line"/>
+      <point x="154" y="591" type="line"/>
+      <point x="160" y="630" type="line"/>
+      <point x="200" y="662" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.komnothaetdia.originalLSB</key>
+      <integer>154</integer>
+    </dict>
+  </lib>
+</glyph>

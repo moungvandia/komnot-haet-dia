@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni201A" format="2">
+  <advance width="272"/>
+  <unicode hex="201A"/>
+  <outline>
+    <contour>
+      <point x="198" y="154" type="line"/>
+      <point x="223" y="128" type="line"/>
+      <point x="237" y="98" type="line"/>
+      <point x="240" y="60" type="line"/>
+      <point x="222" y="25" type="line"/>
+      <point x="193" y="-3" type="line"/>
+      <point x="164" y="-24" type="line"/>
+      <point x="124" y="-46" type="line"/>
+      <point x="72" y="8" type="line"/>
+      <point x="91" y="39" type="line"/>
+      <point x="96" y="56" type="line"/>
+      <point x="95" y="70" type="line"/>
+      <point x="99" y="83" type="line"/>
+      <point x="117" y="100" type="line"/>
+      <point x="123" y="122" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.komnothaetdia.originalLSB</key>
+      <integer>72</integer>
+    </dict>
+  </lib>
+</glyph>
