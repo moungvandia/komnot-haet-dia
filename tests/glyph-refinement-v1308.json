@@ -1,0 +1,16 @@
+{
+  "Regular": {
+    "glyphs": 677,
+    "unicode_mappings": 487,
+    "cases": 18786,
+    "changed_cases": [],
+    "sha256": "aaa28590a721aa48f2d89a55996fc92c420a212bf04ee4111ea40451a7ae877a"
+  },
+  "Bold": {
+    "glyphs": 677,
+    "unicode_mappings": 487,
+    "cases": 18786,
+    "changed_cases": [],
+    "sha256": "efa14c88d1f38a3a4072fe8f19597b8d52e74aa910a8795a3daacd7e188e76ce"
+  }
+}
