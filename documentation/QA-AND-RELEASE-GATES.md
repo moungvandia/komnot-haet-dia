@@ -9,10 +9,10 @@
 ## Verified tests
 - FontBakery 1.1.0 Google Fonts profile, offline (--skip-network), both weights. This is a separate validator from the earlier V1.0 Fontspector results.
 - All 273 existing shaping tests, 190 exact Khmer position regressions, 319 Latin Core mappings and 14 latent dotted-circle mark attachments, per weight.
-- All 18,513 synthetic base/subscript/vowel clusters per weight produce exactly the same glyph names and positions as V1.1. Used mechanical combinations to stress test, not as a dictionary. All old ordinary samples fit the new default vertical bounds: Regular -652 to 1268, Bold -662 to 1276. 78 Regular and 92 Bold synthetic combinations extend below the new default box, but every tested cluster fits the Windows clipping envelope. Extremely deep synthetic combinations may need extra paragraph leading. macOS installation and typing in both weights were tested by Vandy Moung, who reported all good on 31 December 2026. Native Windows, Microsoft Word and Canva testing remain pending.
+- All 18,513 synthetic base/subscript/vowel clusters per weight produce exactly the same glyph names and positions as V1.1. Used mechanical combinations to stress test, not as a dictionary. All old ordinary samples fit the new default vertical bounds: Regular -652 to 1268, Bold -662 to 1276. 78 Regular and 92 Bold synthetic combinations extend below the new default box, but every tested cluster fits the Windows clipping envelope. Extremely deep synthetic combinations may need extra paragraph leading. macOS and Windows installation and typing in both weights were tested by Vandy Moung, who reported all good on 31 December 2026. Native Microsoft Word and Canva testing remain pending.
 - All 677 glyphs per weight and 487 Unicode mappings retained. GSUB/GPOS/GDEF semantic XML unchanged from V1.1 and rebuilt source. Only intentional path cleanup and two RO optical changes affected outlines.
 
-## Remaining before submission
+## Review notes
 - The public GitHub URL and canonical copyright record are set; original notices are retained. Creator and design director credit is confirmed as Vandy Moung.
 - Review the remaining quality warnings and other native platforms; an independent Khmer type designer should proof the final optical changes and letter distinctions (ក/ត, ប/ច, etc.), accent forms and phrase-level readability. No claim of catalog acceptance.
 - Noto attribution and the OFL notices are retained. Online photographic references were used for inspiration and are not distributed.

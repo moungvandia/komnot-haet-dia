@@ -2,6 +2,8 @@
 
 កំណត់ហេតុឌីយ៉ា is a Khmer and Latin display/text typeface inspired by Khmer typewriter-era book typography from the 1980s (អង្គុលីលេខ) in Regular 400 and Bold 700. This folder is a candidate for review, not an accepted Google Fonts release. The design is derived and reinterpreted from OFL-licensed Noto Serif Khmer technical/outline foundations, rather than an exclusively original typeface. See provenance notes.
 
+![Komnot Haet Dia Regular and Bold specimen](documentation/KomnotHaetDia-V1.3-Specimen.png)
+
 Install only fonts/ttf/KomnotHaetDia-Regular.ttf and Bold.ttf, after deactivating earlier versions. The copies under tests/baseline are historical V1.1 test inputs, not additional styles.
 
 ## Creator
@@ -14,15 +16,19 @@ Vandy Moung, creator and design director (Cambodian designer and creator of Nadi
 - Full outline sources are UFO. Compact TTX retains GSUB, GPOS, GDEF, naming, metrics, STAT and prep. Canonical TTFs are built using BOTH source formats.
 
 ## Build
-Use Python 3.12 and fonttools 4.69.1:
-    python -m pip install fonttools==4.69.1
-    python tools/build.py --style Regular --output rebuilt-Regular.ttf
-    python tools/build.py --style Bold --output rebuilt-Bold.ttf
+Use Python 3.12 and install the pinned dependencies:
+
+```sh
+python -m pip install -r requirements.txt
+bash sources/build.sh
+```
+
+To rebuild both weights without overwriting the checked-in TTFs, pass an output directory: `bash sources/build.sh /tmp/komnot-rebuild`. Both rebuilt V1.301 files were verified byte-for-byte against the checked-in binaries.
 
 ## QA
-Read documentation/QA-AND-RELEASE-GATES.md and tests. The offline FontBakery Google Fonts profile test is a separate test from earlier Fontspector reports and is not evidence of Google acceptance. The exact V1.301 binaries returned 0 failures, 26 warnings and 194 passes in FontBakery’s Google Fonts profile (offline). Both Regular and Bold were tested on macOS by Vandy Moung, who reported successful installation and typing in Khmer and English. Independent proofing remains necessary.
+Read documentation/QA-AND-RELEASE-GATES.md and tests. The offline FontBakery Google Fonts profile test is a separate test from earlier Fontspector reports and is not evidence of Google acceptance. The exact V1.301 binaries returned 0 failures, 26 warnings and 194 passes in FontBakery’s Google Fonts profile (offline). Both Regular and Bold were tested on macOS and Windows by Vandy Moung, who reported successful installation and typing in Khmer and English. Independent proofing remains necessary.
 
-The source repository is public as of 31 December 2026. Windows, Word, Canva and independent Khmer type-design review remain to be checked. The original online reference images and unrelated font files are not distributed.
+The source repository is public as of 31 December 2026. Word, Canva and independent Khmer type-design review remain to be checked. The original online reference images and unrelated font files are not distributed.
 
 License: SIL OFL 1.1 with original notices preserved; see OFL.txt and documentation/PROVENANCE-V1.2.md.
 
