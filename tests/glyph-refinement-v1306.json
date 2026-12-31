@@ -1,0 +1,24 @@
+{
+  "Regular": {
+    "glyphs": 677,
+    "unicode_mappings": 487,
+    "cases": 18786,
+    "changed_cases": [
+      "គ្នា",
+      "គ្នោ",
+      "គ្នៅ"
+    ],
+    "sha256": "90d6d4630e796091e8f1bb233f7aa911e66434d51d4d4b434a6dc1939c9e4a66"
+  },
+  "Bold": {
+    "glyphs": 677,
+    "unicode_mappings": 487,
+    "cases": 18786,
+    "changed_cases": [
+      "គ្នា",
+      "គ្នោ",
+      "គ្នៅ"
+    ],
+    "sha256": "bcf986e7dabc9ce995ac43d5f20c96a2e11358b7e0425fde619ab6cb2c2deab8"
+  }
+}
